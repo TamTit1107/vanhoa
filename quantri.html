@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trang Quản Trị Bó Lá Cải</title>
+    <link rel="stylesheet" href="./output.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Roboto:wght@400;500&display=swap"
+    />
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"
+    ></script>
+    <script defer src="./logic.js"></script>
+    <script src="path-to-the-file/splide.min.js"></script>
+  </head>
+  <body class="flex">
+    <aside class="h-screen">
+      <div class="h-full w-56 bg-[#152340]">
+        <div class="px-4 py-4 gap-4">
+          <h1 class="text-white text-[20px] font-semibold pb-4">Báo Lá Cải</h1>
+          <nav>
+            <ul class="text-white">
+              <li
+                class="py-2 my-4 hover:bg-blue-500 hover:rounded-2xl flex items-center px-4"
+              >
+                Bài viết
+              </li>
+              <li
+                class="py-2 my-4 hover:bg-blue-500 hover:rounded-2xl flex items-center px-4"
+              >
+                Tổng quan
+              </li>
+              <li
+                class="py-2 my-4 hover:bg-blue-500 hover:rounded-2xl flex items-center px-4"
+              >
+                Danh mục
+              </li>
+              <li
+                class="py-2 my-4 hover:bg-blue-500 hover:rounded-2xl flex items-center px-4"
+              >
+                Thẻ
+              </li>
+              <li
+                class="py-2 my-4 hover:bg-blue-500 hover:rounded-2xl flex items-center px-4"
+              >
+                Thư viện Media
+              </li>
+              <li
+                class="py-2 my-4 hover:bg-blue-500 hover:rounded-2xl flex items-center px-4"
+              >
+                Bình luận
+              </li>
+              <li
+                class="py-2 my-4 hover:bg-blue-500 hover:rounded-2xl flex items-center px-4"
+              >
+                Người dùng
+              </li>
+              <li
+                class="py-2 my-4 hover:bg-blue-500 hover:rounded-2xl flex items-center px-4"
+              >
+                Cài đặt
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </aside>
+    <div class="p-8 flex-1 min-w-0 bg-gray-100">
+      <div class="flex items-center justify-between">
+        <a class="block text-[30px]">Bài Viết</a>
+        <button class="py-3 px-6 rounded-xl bg-blue-600 text-white">
+          <a href="vietbai.html" class="block">Viết bài mới</a>
+        </button>
+      </div>
+      <div class="grid grid-cols-12 gap-3 py-6">
+        <input
+          placeholder="Tìm theo tiêu đề, Tác giả"
+          class="col-span-8 bg-white border border-gray-300 h-12 rounded-xl p-4"
+        />
+        <div class="relative col-span-2">
+          <select
+            class="w-full appearance-none rounded-xl border border-gray-300 bg-white px-4 py-3 pr-10 text-base"
+          >
+            <option>Chuyên mục</option>
+            <option>Thời sự</option>
+            <option>Giải trí</option>
+            <option>Thể thao</option>
+          </select>
+
+          <svg
+            class="pointer-events-none absolute right-3 top-1/2 h-4 w-4 -translate-y-1/2"
+            viewBox="0 0 20 20"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <path
+              d="M5 8l5 5 5-5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </div>
+        <div class="relative col-span-2">
+          <select
+            class="w-full appearance-none rounded-xl border border-gray-300 bg-white px-4 py-3 pr-10 text-base"
+          >
+            <option>Trạng thái</option>
+            <option>Đã đăng</option>
+            <option>Chờ duyệt</option>
+            <option>Nháp</option>
+          </select>
+
+          <svg
+            class="pointer-events-none absolute right-3 top-1/2 h-4 w-4 -translate-y-1/2"
+            viewBox="0 0 20 20"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <path
+              d="M5 8l5 5 5-5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </div>
+      </div>
+      <div class="bg-white w-full rounded-xl h-180">
+        <table class="w-full table-fixed text-left">
+          <thead class="border-b border-gray-200">
+            <tr>
+              <th class="w-[40%] px-6 py-4 font-medium">Tiêu đề</th>
+              <th class="w-[13%] px-6 py-4 font-medium">Chuyên mục</th>
+              <th class="w-[13%] px-6 py-4 font-medium">Tác giả</th>
+              <th class="w-[14%] px-6 py-4 font-medium">Trạng thái</th>
+              <th class="w-[10%] px-6 py-4 font-medium">Ngày</th>
+              <th class="w-[15%] px-6 py-4 font-medium">Thao tác</th>
+            </tr>
+          </thead>
+          <tbody id="danh-sach" class="divide-y divide-gray-300"></tbody>
+        </table>
+      </div>
+    </div>
+    <script>
+      const tenTrangThai = {
+        ban_nhap: "Nháp",
+        da_dang: "Đã đăng",
+        da_go: "Đã gỡ",
+      };
+
+      async function taiBaiViet() {
+        const res = await fetch("/api/bai-viet");
+        const { data } = await res.json();
+        const bang = document.querySelector("#danh-sach");
+
+        data.forEach((bai) => {
+          const dong = bang.insertRow();
+          const cacO = [
+            bai.tieu_de,
+            bai.ten_chuyen_muc,
+            bai.nguoi_tao,
+            tenTrangThai[bai.trang_thai],
+            new Date(bai.ngay_tao).toLocaleDateString("vi-VN"),
+          ];
+          cacO.forEach((chu) => {
+            const o = dong.insertCell();
+            o.className = "px-6 py-5";
+            o.textContent = chu;
+          });
+          const thaoTac = dong.insertCell();
+          thaoTac.className = "px-2 py-5 whitespace-nowrap";
+
+          const sua = document.createElement("a");
+          sua.textContent = "Sửa";
+          sua.href = "vietbai.html?id=" + bai.ma_bai_viet;
+          sua.className = "text-blue-600 hover:underline";
+
+          const xoa = document.createElement("button");
+          xoa.textContent = "Xóa";
+          xoa.className = "text-red-700 hover:underline px-3";
+          xoa.onclick = async () => {
+            if (!confirm("Xóa bài: " + bai.tieu_de + "?")) return;
+            const kq = await fetch("/api/bai-viet/" + bai.ma_bai_viet, {
+              method: "DELETE",
+            });
+            if (kq.ok) dong.remove();
+            else alert("Không xóa được bài viết");
+          };
+
+          thaoTac.append(sua, xoa);
+        });
+      }
+
+      taiBaiViet();
+    </script>
+  </body>
+</html>

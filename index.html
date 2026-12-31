@@ -1,0 +1,2392 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./output.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Roboto:wght@400;500&display=swap"
+    />
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"
+    ></script>
+    <script defer src="./logic.js"></script>
+    <script src="path-to-the-file/splide.min.js"></script>
+  </head>
+  <body class="bg-[#F7F5F0]">
+    <section class="h-full max-h-37 w-full max-w-312 mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-3 border-b border-black py-8">
+        <div
+          class="col-span-1 self-center justify-self-start font-family font-bold font-['Times_New_Roman'] text-[20px]"
+        >
+          Thứ ngày tháng
+        </div>
+
+        <div class="col-span-1">
+          <img
+            class="h-full max-h-21 w-full max-w-62 items-center"
+            src="https://cdn.baovanhoa.vn/web/vendor/logo-full.v1.svg"
+          />
+        </div>
+        <div class="col-span-1 h-full max-h-12.5 text-right">
+          <div class="flex gap-10 justify-end">
+            <div class="hover:text-red-700">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-search preview-icon"
+              >
+                <path d="m21 21-4.34-4.34" />
+                <circle cx="11" cy="11" r="8" />
+              </svg>
+            </div>
+            <div class="flex hover:text-red-700">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-user-round preview-icon"
+              >
+                <circle cx="12" cy="8" r="5" />
+                <path d="M20 21a8 8 0 0 0-16 0" />
+              </svg>
+              <a>Đăng nhập</a>
+            </div>
+          </div>
+          <br />
+          <div class="flex gap-4 justify-end">
+            <a class="hover:text-red-700 font-normal">Báo in</a>
+            <a class="hover:text-red-700 font-normal">Podcast</a>
+            <a class="hover:text-red-700 font-normal">Mới nhất</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <nav
+      class="w-full max-w-300 hidden md:flex h-13.5 border-b border-gray-300 mx-auto" 
+    >
+      <div
+        class="w-full mx-auto h-full flex items-center justify-between gap-1"
+      >
+        <a class="transition flex items-center"
+          ><svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+            class="w-6 h-6"
+          >
+            <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z" />
+          </svg>
+        </a>
+        <div class="relative group h-full flex items-center">
+          <a href="chuyenmuc.html"
+            class="font-medium text-[16px] hover:text-red-700 whitespace-nowrap"
+            >Chính trị</a
+          >
+          <div
+            class="absolute top-full -left-4 z-50 hidden w-60 border-t-2 border-red-700 bg-[#FAF9F6] px-6 py-1 shadow-lg group-hover:block"
+          >
+            <span
+              class="absolute bottom-full left-7 h-0 w-0 border-x-[6px] border-b-[6px] border-x-transparent border-b-red-700"
+            ></span>
+
+            <ul class="divide-y divide-gray-300 text-[16px] text-gray-700">
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Thời sự</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Biển đảo Tổ quốc</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Văn hóa & Suy ngẫm</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="relative group h-full flex items-center">
+          <a
+            class="class="font-medium text-[16px] hover:text-red-700 whitespace-nowrap"
+            >Văn hóa</a
+          >
+          <div
+            class="absolute top-full -left-4 z-50 hidden w-60 border-t-2 border-red-700 bg-[#FAF9F6] px-6 py-1 shadow-lg group-hover:block"
+          >
+            <span
+              class="absolute bottom-full left-7 h-0 w-0 border-x-[6px] border-b-[6px] border-x-transparent border-b-red-700"
+            ></span>
+
+            <ul class="divide-y divide-gray-300 text-[16px] text-gray-700">
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Chính sách quản lý</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Di sản</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Văn hóa cơ sở</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Đời sống văn hóa</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Công nghiệp văn hóa</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="relative group h-full flex items-center">
+          <a
+            class="class="font-medium text-[16px] hover:text-red-700 whitespace-nowrap"
+            >Báo chí</a
+          >
+          <div
+            class="absolute top-full -left-4 z-50 hidden w-60 border-t-2 border-red-700 bg-[#FAF9F6] px-6 py-1 shadow-lg group-hover:block"
+          >
+            <span
+              class="absolute bottom-full left-7 h-0 w-0 border-x-[6px] border-b-[6px] border-x-transparent border-b-red-700"
+            ></span>
+
+            <ul class="divide-y divide-gray-300 text-[16px] text-gray-700">
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Chính sách quản lý</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Toàn cảnh báo chí</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Thông tin đối ngoại</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Văn hóa số</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Xử phạt hành chính</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="relative group h-full flex items-center">
+          <a
+            class="class="font-medium text-[16px] hover:text-red-700 whitespace-nowrap"
+            >Văn hóa</a
+          >
+          <div
+            class="absolute top-full -left-4 z-50 hidden w-60 border-t-2 border-red-700 bg-[#FAF9F6] px-6 py-1 shadow-lg group-hover:block"
+          >
+            <span
+              class="absolute bottom-full left-7 h-0 w-0 border-x-[6px] border-b-[6px] border-x-transparent border-b-red-700"
+            ></span>
+
+            <ul class="divide-y divide-gray-300 text-[16px] text-gray-700">
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Chính sách quản lý</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block "
+                  >Đời sống xuất bản, in và phát hành</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Văn hóa đọc</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Đọc sách</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Xử phạt vi phạm hành chính</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="relative group h-full flex items-center">
+          <a
+            class="class="font-medium text-[16px] hover:text-red-700 whitespace-nowrap"
+            >Thể thao</a
+          >
+          <div
+            class="absolute top-full -left-4 z-50 hidden w-60 border-t-2 border-red-700 bg-[#FAF9F6] px-6 py-1 shadow-lg group-hover:block"
+          >
+            <span
+              class="absolute bottom-full left-7 h-0 w-0 border-x-[6px] border-b-[6px] border-x-transparent border-b-red-700"
+            ></span>
+
+            <ul class="divide-y divide-gray-300 text-[16px] text-gray-700">
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Chính sách quản lý</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Thể thao trong nước</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Thể thao quốc tế</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Hậu trường</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Câu chuyện thể thao</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="relative group h-full flex items-center">
+          <a
+            class="class="font-medium text-[16px] hover:text-red-700 whitespace-nowrap"
+            >Du lịch</a
+          >
+          <div
+            class="absolute top-full -left-4 z-50 hidden w-60 border-t-2 border-red-700 bg-[#FAF9F6] px-6 py-1 shadow-lg group-hover:block"
+          >
+            <span
+              class="absolute bottom-full left-7 h-0 w-0 border-x-[6px] border-b-[6px] border-x-transparent border-b-red-700"
+            ></span>
+
+            <ul class="divide-y divide-gray-300 text-[16px] text-gray-700">
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Chính sách quản lý</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Điểm đến</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Khám phá</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Ẩm thực</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Du lịch Nông nghiệp - Nông thôn</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="relative group h-full flex items-center">
+          <a
+            class="class="font-medium text-[16px] hover:text-red-700 whitespace-nowrap"
+            >Gia đình</a
+          >
+          <div
+            class="absolute top-full -left-4 z-50 hidden w-60 border-t-2 border-red-700 bg-[#FAF9F6] px-6 py-1 shadow-lg group-hover:block"
+          >
+            <span
+              class="absolute bottom-full left-7 h-0 w-0 border-x-[6px] border-b-[6px] border-x-transparent border-b-red-700"
+            ></span>
+
+            <ul class="divide-y divide-gray-300 text-[16px] text-gray-700">
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Gia đình 360 Độ</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Chính sách quản lý</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Tâm sự chuyện nhà</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="relative group h-full flex items-center">
+          <a
+            class="class="font-medium text-[16px] hover:text-red-700 whitespace-nowrap"
+            >Nghệ thuật</a
+          >
+          <div
+            class="absolute top-full -left-4 z-50 hidden w-60 border-t-2 border-red-700 bg-[#FAF9F6] px-6 py-1 shadow-lg group-hover:block"
+          >
+            <span
+              class="absolute bottom-full left-7 h-0 w-0 border-x-[6px] border-b-[6px] border-x-transparent border-b-red-700"
+            ></span>
+
+            <ul class="divide-y divide-gray-300 text-[16px] text-gray-700">
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Văn học</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Điện ảnh</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Âm nhạc</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Sân khấu - Múa</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Mỹ thuật - Nhiếp ảnh</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="relative group h-full flex items-center">
+          <a
+            class="class="font-medium text-[16px] hover:text-red-700 whitespace-nowrap"
+            >Giải trí</a
+          >
+          <div
+            class="absolute top-full -left-4 z-50 hidden w-60 border-t-2 border-red-700 bg-[#FAF9F6] px-6 py-1 shadow-lg group-hover:block"
+          >
+            <span
+              class="absolute bottom-full left-7 h-0 w-0 border-x-[6px] border-b-[6px] border-x-transparent border-b-red-700"
+            ></span>
+
+            <ul class="divide-y divide-gray-300 text-[16px] text-gray-700">
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Truyền hình</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Thời trang</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Showbiz</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Cùng thư giãn</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="relative group h-full flex items-center">
+          <a
+            class="class="font-medium text-[16px] hover:text-red-700 whitespace-nowrap"
+            >Đời sống</a
+          >
+          <div
+            class="absolute top-full -left-4 z-50 hidden w-60 border-t-2 border-red-700 bg-[#FAF9F6] px-6 py-1 shadow-lg group-hover:block"
+          >
+            <span
+              class="absolute bottom-full left-7 h-0 w-0 border-x-[6px] border-b-[6px] border-x-transparent border-b-red-700"
+            ></span>
+
+            <ul class="divide-y divide-gray-300 text-[16px] text-gray-700">
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Giáo dục - Khoa học
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Y tế - Sức khỏe
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Bạn trẻ
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Lối sống
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Môi trường khí hậu
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Giao thông
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Xã hội
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Bảo vệ người tiêu dùng
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="relative group h-full flex items-center">
+          <a
+            class="class="font-medium text-[16px] hover:text-red-700 whitespace-nowrap"
+            >Kinh tế</a
+          >
+          <div
+            class="absolute top-full -left-4 z-50 hidden w-60 border-t-2 border-red-700 bg-[#FAF9F6] px-6 py-1 shadow-lg group-hover:block"
+          >
+            <span
+              class="absolute bottom-full left-7 h-0 w-0 border-x-[6px] border-b-[6px] border-x-transparent border-b-red-700"
+            ></span>
+
+            <ul class="divide-y divide-gray-300 text-[16px] text-gray-700">
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Doanh nghiệp
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Chứng khoán
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Địa phương
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Thị trường
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Nông thôn mới
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Hàng Việt Nam
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Bất động sản
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="relative group h-full flex items-center">
+          <a
+            class="class="font-medium text-[16px] hover:text-red-700 whitespace-nowrap"
+            >Dân tộc - Tôn giáo</a
+          >
+          <div
+            class="absolute top-full -left-4 z-50 hidden w-60 border-t-2 border-red-700 bg-[#FAF9F6] px-6 py-1 shadow-lg group-hover:block"
+          >
+            <span
+              class="absolute bottom-full left-7 h-0 w-0 border-x-[6px] border-b-[6px] border-x-transparent border-b-red-700"
+            ></span>
+
+            <ul class="divide-y divide-gray-300 text-[16px] text-gray-700">
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Đại đoàn kết
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Văn hóa - Xã hội vùng miền
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Văn hóa, du lịch dân tộc thiểu số
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Chuyên đề về dân tộc thiểu số và miền núi
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="relative group h-full flex items-center">
+          <a
+            class="class="font-medium text-[16px] hover:text-red-700 whitespace-nowrap"
+            >Chuyên đề</a
+          >
+          <div
+            class="absolute top-full -left-4 z-50 hidden w-60 border-t-2 border-red-700 bg-[#FAF9F6] px-6 py-1 shadow-lg group-hover:block"
+          >
+            <span
+              class="absolute bottom-full left-7 h-0 w-0 border-x-[6px] border-b-[6px] border-x-transparent border-b-red-700"
+            ></span>
+
+            <ul class="divide-y divide-gray-300 text-[16px] text-gray-700">
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Học Tập và làm theo Bác
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Đời sống xanh 
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Việt Nam - Kỷ nguyên vươn mình
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Quy hoạch mạng lưới cơ sở VHTTDL tầm nhìn đến 2045
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Chương trình mục tiêu quốc gia về phát triển văn hóa
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Xây dựng và bảo vệ nền tảng tư tưởng của Đảng
+              </li>
+            </ul>
+          </div>
+        </div>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          class="lucide lucide-menu preview-icon"
+        >
+          <path d="M4 5h16" />
+          <path d="M4 12h16" />
+          <path d="M4 19h16" />
+        </svg>
+      </div>
+    </nav>
+    <section class="w-300 mx-auto">
+      
+    </nav>
+    <section id="slider-chinh" class="splide mx-auto my-8 w-full max-w-300">
+      <div class="splide__track">
+        <ul class="splide__list">
+          <li class="splide__slide relative">
+            <img
+              class="block w-full max-w-300 h-auto aspect-15/7 object-cover"
+              src="https://placehold.co/600x400"
+            />
+            <div
+              class="absolute bottom-0 left-0 w-full h-1/4 bg-linear-to-t from-black/80 via-black/40 to-transparent"
+            ></div>
+            <div class="absolute bottom-0 h-1/4 left-0 p-4 pl-28 pr-40">
+              <h2 class="text-white text-[30px] font-bold">
+                8h hôm nay 5/10, chính thức mở cổng Cuộc thi trực tuyến Tìm hiểu
+                pháp luật về trật tự, an toàn giao thông năm 2026
+              </h2>
+            </div>
+          </li>
+          <li class="splide__slide relative">
+            <img
+              class="block w-full max-w-300 h-auto aspect-15/7 object-cover"
+              src="https://placehold.co/600x400"
+            />
+            <div
+              class="absolute bottom-0 left-0 w-full h-1/4 bg-linear-to-t from-black/80 via-black/40 to-transparent"
+            ></div>
+            <div class="absolute bottom-0 h-1/4 left-0 p-4 pl-28 pr-40">
+              <h2 class="text-white text-[30px] font-bold">
+                8h hôm nay 5/10, chính thức mở cổng Cuộc thi trực tuyến Tìm hiểu
+                pháp luật về trật tự, an toàn giao thông năm 2026
+              </h2>
+            </div>
+          </li>
+          <li class="splide__slide relative">
+            <img
+              class="block w-full max-w-300 h-auto aspect-15/7 object-cover"
+              src="https://placehold.co/600x400"
+            />
+            <div
+              class="absolute bottom-0 left-0 w-full h-1/4 bg-linear-to-t from-black/80 via-black/40 to-transparent"
+            ></div>
+            <div class="absolute bottom-0 h-1/4 left-0 p-4 pl-28 pr-40">
+              <h2 class="text-white text-[30px] font-bold">
+                8h hôm nay 5/10, chính thức mở cổng Cuộc thi trực tuyến Tìm hiểu
+                pháp luật về trật tự, an toàn giao thông năm 2026
+              </h2>
+            </div>
+          </li> 
+          <li class="splide__slide relative">
+            <img
+              class="block w-full max-w-300 h-auto aspect-15/7 object-cover"
+              src="https://placehold.co/600x400"
+            />
+            <div
+              class="absolute bottom-0 left-0 w-full h-1/4 bg-linear-to-t from-black/80 via-black/40 to-transparent"
+            ></div>
+            <div class="absolute bottom-0 h-1/4 left-0 p-4 pl-28 pr-40">
+              <h2 class="text-white text-[30px] font-bold">
+                8h hôm nay 5/10, chính thức mở cổng Cuộc thi trực tuyến Tìm hiểu
+                pháp luật về trật tự, an toàn giao thông năm 2026
+              </h2>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div id="tin-duoi-slider" class="w-full max-w-300 mx-auto px-10 grid grid-cols-4">
+        <button
+          class="col-span-1 h-33.5 bg-white rounded-bl-3xl border border-gray-300 flex items-start justify-start text-left"
+        >
+          <a
+            class="px-5 pt-5 pb-6 text-[18px] text-gray-500 font-semibold hover:text-black"
+            >Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste at
+            maiores suscipit?
+          </a>
+        </button>
+        <button
+          class="col-span-1 h-33.5 bg-white border border-gray-300 flex items-start justify-start text-left"
+        >
+          <a
+            class="px-5 pt-5 pb-6 text-[18px] text-gray-500 font-semibold hover:text-black"
+            >Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste at
+            maiores suscipit?
+          </a>
+        </button>
+        <button
+          class="col-span-1 h-33.5 bg-white border border-gray-300 flex items-start justify-start text-left"
+        >
+          <a
+            class="px-5 pt-5 pb-6 text-[18px] text-gray-500 font-semibold hover:text-black"
+            >Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste at
+            maiores suscipit?
+          </a>
+        </button>
+        <button
+          class="col-span-1 h-33.5 bg-white rounded-br-3xl border border-gray-300 flex items-start justify-start text-left"
+        >
+          <a
+            class="px-5 pt-5 pb-6 text-[18px] text-gray-500 font-semibold hover:text-black"
+            >Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste at
+            maiores suscipit?
+          </a>
+        </button>
+      </div>
+    </section>
+    <div class="h-185.5 w-312 mx-auto pl-6">
+      <h1
+        class="pt-20 font-black text-[30px] font-['Times_New_Roman'] border-b border-black w-213 hover:text-red-700"
+      >
+        CHÍNH TRỊ
+      </h1>
+      <div class="h-73 w-213 pt-6 flex flex-wrap">
+        <img
+          class="w-115 aspect-460/292 h-full object-cover pr-6"
+          src="https://placehold.co/600x400"
+        />
+        <div class="w-88">
+          <a
+            class="font-bold text-[28px] font-['Time_New_Roman'] hover:text-red-700"
+          >
+            Việt Nam - Belarus ra Tuyên bố chung, ưu tiên hệ hợp tác văn hóa,
+            thể thao và du lịch</a
+          >
+          <p class="text-[15px]">
+            VHO - Tổng Bí thư, Chủ tịch nước Tô Lâm và Tổng thống Cộng hòa
+            Belarus nhấn mạnh ưu tiên phát triển quan hệ hợp tác trong các lĩnh
+            vực khoa học, công nghệ cao, chuyển đổi số, giáo dục nghề nghiệp và
+            giáo dục đại học, y tế, văn hóa, thể thao và du lịch.
+          </p>
+        </div>
+        <div class="gap-6 w-full grid grid-cols-3">
+          <div class="pt-5 mt-5 border-t">
+            <img src="https://placehold.co/600x400" />
+            <a
+              class="font-['Times_New_Roman'] font-semibold text-[18px] pt-3 block"
+              >Thủ tướng yêu cầu cầu làm tốt công tác truyền thông chính sách</a
+            >
+          </div>
+          <div class="pt-5 mt-5 border-t">
+            <img src="https://placehold.co/600x400" />
+            <a
+              class="font-['Times_New_Roman'] font-semibold text-[18px] pt-3 block"
+              >Việt Nam - Trung Quốc tăng cường hợp tác bảo tồn và phát huy giá
+              trị di sản, du lịch</a
+            >
+          </div>
+          <div class="pt-5 mt-5 border-t">
+            <img src="https://placehold.co/600x400" />
+            <a
+              class="font-['Times_New_Roman'] font-semibold text-[18px] pt-3 block"
+              >Thắt chặt tình hữu nghị Việt Nam - Lào thông qua hợp tác văn hóa,
+              thể thao và du lịch</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="w-300 mx-auto pt-10">
+      <h1
+        class="pt-20 font-black text-[30px] font-['Times_New_Roman'] border-b border-black hover:text-red-700"
+      >
+        VĂN HÓA
+      </h1>
+      <div class="grid grid-cols-12 pt-8">
+        <img
+          class="col-span-8 aspect-797/498 col-start-1 row-start-1 w-full h-full object-cover"
+          src="https://placehold.co/600x400"
+        />
+        <div
+          class="col-span-5 bg-white row-start-1 self-center z-10 col-start-8 h-75 w-125"
+        >
+          <div class="p-10 border-t-4 border-red-700">
+            <a>DI SẢN</a><br />
+            <a class="text-[32px] font-['Times_New_Roman'] font-bold"
+              >Di sản Mo Mường được UNESCO ghi danh vào danh sách di sản văn hóa
+              phi vật thể cần bảo vệ khẩn cấp</a
+            >
+          </div>
+        </div>
+      </div>
+      <div class="grid grid-cols-4 pt-8">
+        <div class="col-span-1 pt-6 pr-6">
+          <a class="text-[12px] text-red-700 font-bold">DI SẢN</a>
+          <br />
+          <a
+            class="text-[20px] font-['Times_New_Roman'] hover:text-red-700 font-bold"
+            >Phát huy vai trò chủ thể cộng đồng trong thực hành tín ngưỡng thờ
+            Mẫu Tam phủ tại Phủ Quảng Cung</a
+          >
+        </div>
+        <div class="col-span-1 pt-6 px-6 border-l border-gray-300">
+          <a class="text-[12px] text-red-700 font-bold">DI SẢN</a>
+          <br />
+          <a
+            class="text-[20px] font-['Times_New_Roman'] hover:text-red-700 font-bold"
+            >Kỳ 1 - Dấu tích thuyền xưa trên đá và gạch</a
+          >
+        </div>
+        <div class="col-span-1 pt-6 px-6 border-l border-gray-300">
+          <a class="text-[12px] text-red-700 font-bold">DI SẢN</a>
+          <br />
+          <a
+            class="text-[20px] font-['Times_New_Roman'] hover:text-red-700 font-bold"
+            >Lễ cấp sắc 7 đèn - nơi lưu giữ đạo lý và bản sắc người Dao</a
+          >
+        </div>
+        <div class="col-span-1 pt-6 px-6 border-l border-gray-300">
+          <a class="text-[12px] text-red-700 font-bold">DI SẢN</a>
+          <br />
+          <a
+            class="text-[20px] font-['Times_New_Roman'] hover:text-red-700 font-bold"
+            >UNESCO hỗ trợ xây dựng kế hoạch quản lý rủi ro cho phố cổ Hội An</a
+          >
+        </div>
+      </div>
+      <div class="grid grid-cols-2 pt-10 gap-12">
+        <div class="col-span-1">
+          <h1
+            class="font-['Times_New_Roman'] text-[28px] font-bold hover:text-red-700 border-b border-gray-300"
+          >
+            BÁO CHÍ
+          </h1>
+          <img
+            class="pt-4 aspect-576/324 object-cover"
+            src="https://placehold.co/600x400"
+          />
+          <h2
+            class="font-bold text-[20px] font-['Times_New_Roman'] hover:text-red-700 pb-4 border-b border-gray-300"
+          >
+            Báo Văn Hóa đoạt nhiều giải tại Giải thưởng toàn quốc về thông tin
+            đối ngoại lần thứ XII
+          </h2>
+          <a class="py-3 block font-semibold border-b border-gray-300"
+            >Tối nay diễn ra Lễ trao Giải thưởng toàn quốc về thông tin đối
+            ngoại lần thứ XII - năm 2026</a
+          >
+          <a class="py-3 block font-semibold border-b border-gray-300"
+            >AI và Big Data: Vì sao báo chí Việt Nam cần chuẩn hóa kho dữ
+            liệu?</a
+          >
+          <a class="py-3 block font-semibold"
+            >Ông Tạ Đình Nghĩa tái đắc cử Chủ tịch Hội Nhà báo Cần Thơ</a
+          >
+        </div>
+        <div class="col-span-1">
+          <h1
+            class="font-['Times_New_Roman'] text-[28px] font-bold hover:text-red-700 border-b border-gray-300"
+          >
+            BÁO CHÍ
+          </h1>
+          <img
+            class="pt-4 aspect-576/324 object-cover"
+            src="https://placehold.co/600x400"
+          />
+          <h2
+            class="font-bold text-[20px] font-['Times_New_Roman'] hover:text-red-700 pb-4 border-b border-gray-300"
+          >
+            Tăng cường hợp tác quốc tế trong thực thi quyền tác giả trên môi
+            trường số
+          </h2>
+          <a class="py-3 block font-semibold border-b border-gray-300"
+            >Không cần đến thư viện, người Hàn Quốc vẫn có thể đắm mình trong
+            sách</a
+          >
+          <a class="py-3 block font-semibold border-b border-gray-300"
+            >TP.HCM phát huy giá trị tủ sách gia đình, dòng họ</a
+          >
+          <a class="py-3 block font-semibold"
+            >Đổi mới quản lý, thúc đẩy phát triển lĩnh vực xuất bản, in, phát
+            hành, văn học và thư viện</a
+          >
+        </div>
+      </div>
+    </div>
+    <section class="w-full h-full bg-[#16120F] mt-20">
+      <div class="w-300 mx-auto">
+        <div class="pt-12 flex border-b border-white pb-4.5">
+          <h1
+            class="text-white font-['Times_New_Roman'] font-semibold text-[30px] pr-8"
+          >
+            MULTIMEDIA
+          </h1>
+          <div class="flex gap-4 items-center">
+            <a class="text-white text-[14px] hover:text-red-700">Emagazine</a>
+            <a class="text-white text-[14px] hover:text-red-700">Infographic</a>
+            <a class="text-white text-[14px] hover:text-red-700">Podcast</a>
+            <a class="text-white text-[14px] hover:text-red-700">Short Video</a>
+            <a class="text-white text-[14px] hover:text-red-700">Video</a>
+            <a class="text-white text-[14px] hover:text-red-700">Ảnh</a>
+          </div>
+          <div class="flex ml-auto items-center gap-2">
+            <p class="text-[14px] text-white">Theo dõi Báo Văn Hóa</p>
+            <img
+              class="rounded-4xl h-8 w-8"
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCnYW_9hnpBCmLdfK4x_XFYTir1F--emUqBaN1V8oF1w&s=10"
+            />
+            <img
+              class="rounded-4xl h-8 w-8"
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQJoMY5uG07eNQewnpcQ5z9FBiqx1o8FipRqvthxnWkQ&s=10"
+            />
+            <img
+              class="rounded-4xl h-8 w-8"
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQp2B3GcNPfSo1SepwHJIcOV0ROrH5S3uZxSCMipcA8JQ&s=10"
+            />
+          </div>
+        </div>
+        <div class="flex pt-8 gap-10 pb-12">
+          <div class="w-170.75">
+            <img
+              class="aspect-683/384 object-cover w-full"
+              src="https://placehold.co/600x400"
+            />
+            <a class="pt-4 text-[16px] text-white font-bold block"
+              >Đời sống văn hoá</a
+            >
+            <a
+              class="font-['Times_New_Roman'] text-white font-bold text-[26px] pt-2 block"
+              >Trung Thu phố cổ qua ký ức Hoàng Thùy Linh</a
+            >
+          </div>
+          <div class="w-119.25">
+            <div class="flex border-b border-white pb-6">
+              <img
+                class="aspect-150/113 object-cover h-28.25"
+                src="https://placehold.co/600x400"
+              />
+              <div class="pl-4">
+                <a class="text-[14px] font-semibold text-white block"
+                  >ĐỜI SỐNG VĂN HÓA</a
+                >
+                <a class="text-[22px] text-white font-['Times_New_Roman'] block"
+                  >Để văn hoá, nghệ thuật đến với mọi người</a
+                >
+              </div>
+            </div>
+            <div class="flex border-b border-white py-6">
+              <img
+                class="aspect-150/113 object-cover h-28.25"
+                src="https://placehold.co/600x400"
+              />
+              <div class="pl-4">
+                <a class="text-[14px] font-semibold text-white block"
+                  >ĐỜI SỐNG VĂN HÓA</a
+                >
+                <a class="text-[22px] text-white font-['Times_New_Roman'] block"
+                  >Để văn hoá, nghệ thuật đến với mọi người</a
+                >
+              </div>
+            </div>
+            <div class="flex border-b border-white py-6">
+              <img
+                class="aspect-150/113 object-cover h-28.25"
+                src="https://placehold.co/600x400"
+              />
+              <div class="pl-4">
+                <a class="text-[14px] font-semibold text-white block"
+                  >ĐỜI SỐNG VĂN HÓA</a
+                >
+                <a class="text-[22px] text-white font-['Times_New_Roman'] block"
+                  >Để văn hoá, nghệ thuật đến với mọi người</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="mx-auto flex w-full max-w-300 items-center gap-4">
+            <h2 class="shrink-0 text-sm font-bold tracking-wide text-white">
+              SHORT VIDEO
+            </h2>
+            <span aria-hidden="true" class="h-px flex-1 bg-white/30"></span>
+          </div>
+        </div>
+        <div class="flex">
+          <section
+            id="short-video"
+            class="splide my-8 w-full max-w-238.75 bg-[#16120F] text-white pr-2.5"
+            aria-label="Short Video"
+            data-splide='{"fixedWidth":"227px","gap":"12px"}'
+          >
+            <div class="mb-8 flex items-center gap-4">
+              <h2
+                id="short-video-title"
+                class="shrink-0 text-sm font-bold tracking-widest"
+              >
+                DI SẢN
+              </h2>
+              <a></a>
+            </div>
+            <div class="splide__track pb-10">
+              <ul class="splide__list">
+                <li class="splide__slide relative overflow-hidden">
+                  <img
+                    src="https://placehold.co/600x400"
+                    class="h-101 w-56.75 object-cover"
+                  />
+                  <div
+                    class="absolute bottom-0 left-0 w-full h-1/5 bg-linear-to-t from-black/80 via-black/40 to-transparents"
+                  ></div>
+                  <div class="absolute bottom-0 left-0 p-4">
+                    <h2 class="text-white font-bold text-[15px] line-clamp-4">
+                      Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                      Ipsam velit reprehenderit labore, hic veniam, inventore
+                      molestiae, nihil maiores ut neque molestias illum
+                      explicabo fugiat sequi laborum ducimus consequatur quam
+                      quaerat?
+                    </h2>
+                  </div>
+                </li>
+                <li class="splide__slide relative overflow-hidden">
+                  <img
+                    src="https://placehold.co/600x400"
+                    class="h-101 w-56.75 object-cover"
+                  />
+                  <div
+                    class="absolute bottom-0 left-0 w-full h-1/5 bg-linear-to-t from-black/80 via-black/40 to-transparents"
+                  ></div>
+                  <div class="absolute bottom-0 left-0 p-4">
+                    <h2 class="text-white font-bold text-[15px] line-clamp-4">
+                      Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                      Ipsam velit reprehenderit labore, hic veniam, inventore
+                      molestiae, nihil maiores ut neque molestias illum
+                      explicabo fugiat sequi laborum ducimus consequatur quam
+                      quaerat?
+                    </h2>
+                  </div>
+                </li>
+                <li class="splide__slide relative overflow-hidden">
+                  <img
+                    src="https://placehold.co/600x400"
+                    class="h-101 w-56.75 object-cover"
+                  />
+                  <div
+                    class="absolute bottom-0 left-0 w-full h-1/5 bg-linear-to-t from-black/80 via-black/40 to-transparents"
+                  ></div>
+                  <div class="absolute bottom-0 left-0 p-4">
+                    <h2 class="text-white font-bold text-[15px] line-clamp-4">
+                      Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                      Ipsam velit reprehenderit labore, hic veniam, inventore
+                      molestiae, nihil maiores ut neque molestias illum
+                      explicabo fugiat sequi laborum ducimus consequatur quam
+                      quaerat?
+                    </h2>
+                  </div>
+                </li>
+                <li class="splide__slide relative overflow-hidden">
+                  <img
+                    src="https://placehold.co/600x400"
+                    class="h-101 w-56.75 object-cover"
+                  />
+                  <div
+                    class="absolute bottom-0 left-0 w-full h-1/5 bg-linear-to-t from-black/80 via-black/40 to-transparents"
+                  ></div>
+                  <div class="absolute bottom-0 left-0 p-4">
+                    <h2 class="text-white font-bold text-[15px] line-clamp-4">
+                      Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                      Ipsam velit reprehenderit labore, hic veniam, inventore
+                      molestiae, nihil maiores ut neque molestias illum
+                      explicabo fugiat sequi laborum ducimus consequatur quam
+                      quaerat?
+                    </h2>
+                  </div>
+                </li>
+                <li class="splide__slide relative overflow-hidden">
+                  <img
+                    src="https://placehold.co/600x400"
+                    class="h-101 w-56.75 object-cover"
+                  />
+                  <div
+                    class="absolute bottom-0 left-0 w-full h-1/5 bg-linear-to-t from-black/80 via-black/40 to-transparents"
+                  ></div>
+                  <div class="absolute bottom-0 left-0 p-4">
+                    <h2 class="text-white font-bold text-[15px] line-clamp-4">
+                      Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                      Ipsam velit reprehenderit labore, hic veniam, inventore
+                      molestiae, nihil maiores ut neque molestias illum
+                      explicabo fugiat sequi laborum ducimus consequatur quam
+                      quaerat?
+                    </h2>
+                  </div>
+                </li>
+                <li class="splide__slide relative overflow-hidden">
+                  <img
+                    src="https://placehold.co/600x400"
+                    class="h-101 w-56.75 object-cover"
+                  />
+                  <div
+                    class="absolute bottom-0 left-0 w-full h-1/5 bg-linear-to-t from-black/80 via-black/40 to-transparents"
+                  ></div>
+                  <div class="absolute bottom-0 left-0 p-4">
+                    <h2 class="text-white font-bold text-[15px] line-clamp-4">
+                      Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                      Ipsam velit reprehenderit labore, hic veniam, inventore
+                      molestiae, nihil maiores ut neque molestias illum
+                      explicabo fugiat sequi laborum ducimus consequatur quam
+                      quaerat?
+                    </h2>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </section>
+          <div class="border border-gray-300 h-101 w-56.75 my-21 items-end">
+            <p
+              href="#"
+              class="text-white flex flex-col justify-center items-center h-97 p-4 hover:text-red-700"
+            >
+              Xem tất cả Short Video<br />
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-arrow-right preview-icon"
+              >
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </p>
+          </div>
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+        <script>
+          new Splide("#short-video", {
+            perPage: 3,
+            focus: 0,
+            omitEnd: true,
+          }).mount();
+        </script>
+      </div>
+    </section>
+    <section class="w-300 mx-auto">
+      <div class="pt-20">
+        <h1
+          class="text-[30px] hover:text-red-700 font-bold font-['Times_New_Roman'] border-b border-gray-300 pb-2"
+        >
+          THỂ THAO
+        </h1>
+        <div class="grid grid-cols-4 pt-6 gap-3 w-full lex">
+          <div class="col-span-2 relative overflow-hidden">
+            <img
+              class="aspect-588/532 object-cover"
+              src="https://placehold.co/600x400"
+            />
+            <div
+              class="absolute bottom-0 left-0 w-full h-1/3 bg-linear-to-t from-black/80 via-black/40 to-transparents"
+            ></div>
+            <div class="absolute bottom-0 left-0 p-6">
+              <h1 class="text-[14px] text-white font-bold">
+                THỂ THAO TRONG NƯỚC
+              </h1>
+              <h2 class="text-white font-bold text-[30px]">
+                Lịch thi đấu vòng 10 V.League 2026/27: Đại chiến nhóm đầu
+              </h2>
+            </div>
+          </div>
+          <div class="col-span-1 flex flex-col gap-3">
+            <div class="relative overflow-hidden">
+              <img
+                class="aspect-294/265.5 object-cover"
+                src="https://placehold.co/600x400"
+              />
+              <div
+                class="absolute bottom-0 left-0 w-full h-1/3 bg-linear-to-t from-black/80 via-black/40 to-transparents"
+              ></div>
+              <div class="absolute bottom-0 left-0 p-4">
+                <h2 class="text-white font-bold text-[15px]">
+                  Bảng tổng sắp mới nhất tại Đại hội Thể thao toàn quốc 2026:
+                  TP.HCM vẫn tạo khoảng cách
+                </h2>
+              </div>
+            </div>
+            <div class="relative overflow-hidden">
+              <img
+                class="aspect-294/265.5 object-cover"
+                src="https://placehold.co/600x400"
+              />
+              <div
+                class="absolute bottom-0 left-0 w-full h-1/3 bg-linear-to-t from-black/80 via-black/40 to-transparents"
+              ></div>
+              <div class="absolute bottom-0 left-0 p-4">
+                <h2 class="text-white font-bold text-[15px]">
+                  Sông Lam Nghệ An lần đầu giành “cú đúp” giải thưởng tháng tại
+                  V.League
+                </h2>
+              </div>
+            </div>
+          </div>
+          <div class="col-span-1 flex flex-col gap-3">
+            <div class="relative overflow-hidden">
+              <img
+                class="aspect-294/265.5 object-cover"
+                src="https://placehold.co/600x400"
+              />
+              <div
+                class="absolute bottom-0 left-0 w-full h-1/3 bg-linear-to-t from-black/80 via-black/40 to-transparents"
+              ></div>
+              <div class="absolute bottom-0 left-0 p-4">
+                <h2 class="text-white font-bold text-[15px]">
+                  Lịch thi đấu bóng chuyền Đại hội Thể thao toàn quốc 2026 hôm
+                  nay 4.12
+                </h2>
+              </div>
+            </div>
+            <div class="relative overflow-hidden">
+              <img
+                class="aspect-294/265.5 object-cover"
+                src="https://placehold.co/600x400"
+              />
+              <div
+                class="absolute bottom-0 left-0 w-full h-1/3 bg-linear-to-t from-black/80 via-black/40 to-transparents"
+              ></div>
+              <div class="absolute bottom-0 left-0 p-4">
+                <h2 class="text-white font-bold text-[15px]">
+                  Press Cup 2026 khởi tranh tại TP.HCM quy tụ 6 đội bóng báo chí
+                </h2>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="pt-20">
+        <h1
+          class="text-[30px] hover:text-red-700 font-bold font-['Times_New_Roman'] border-b border-gray-300 pb-2"
+        >
+          DU LỊCH
+        </h1>
+        <div class="relative overflow-hidden">
+          <img
+            class="aspect-1200/514 object-cover w-full pt-6"
+            src="https://placehold.co/600x400"
+          />
+          <div
+            class="absolute bottom-0 left-0 w-full h-1/3 bg-linear-to-t from-black/80 via-black/40 to-transparents"
+          ></div>
+          <div class="absolute bottom-0 left-0 p-4 pb-6">
+            <h1 class="text-white text-[15px] pl-10 font-bold">
+              Chính sách quản lý
+            </h1>
+            <h2
+              class="text-white font-bold text-[40px] pr-150 pl-10 block font-['Times_New_Roman']"
+            >
+              Du lịch Việt Nam trước mục tiêu 25 triệu lượt khách quốc tế: Quá
+              áp lực!
+            </h2>
+          </div>
+        </div>
+        <div class="gap-4 grid grid-cols-4 pt-6">
+          <div class="col-span-1">
+            <div class="relative overflow-hidden">
+              <img
+                class="aspect-288/384 object-cover w-full"
+                src="https://placehold.co/600x400"
+              />
+              <div
+                class="absolute bottom-0 left-0 w-full h-1/3 bg-linear-to-t from-black/80 via-black/40 to-transparents"
+              ></div>
+              <div class="absolute bottom-0 left-0 p-4 pb-2">
+                <h1 class="text-white text-[15px] pl-3 font-bold">
+                  Chính sách quản lý
+                </h1>
+                <h2
+                  class="text-white font-bold text-[18px] px-3 font-['Times_New_Roman']"
+                >
+                  Bảo vệ môi trường trong hoạt động VHTTDL: Cơ hội và thách thức
+                  trong tình hình mới
+                </h2>
+              </div>
+            </div>
+          </div>
+          <div class="col-span-1">
+            <div class="relative overflow-hidden">
+              <img
+                class="aspect-288/384 object-cover w-full"
+                src="https://placehold.co/600x400"
+              />
+              <div
+                class="absolute bottom-0 left-0 w-full h-1/3 bg-linear-to-t from-black/80 via-black/40 to-transparents"
+              ></div>
+              <div class="absolute bottom-0 left-0 p-4 pb-2">
+                <h1 class="text-white text-[15px] pl-3 font-bold">
+                  Chính sách quản lý
+                </h1>
+                <h2
+                  class="text-white font-bold text-[18px] px-3 font-['Times_New_Roman']"
+                >
+                  Bảo vệ môi trường trong hoạt động VHTTDL: Cơ hội và thách thức
+                  trong tình hình mới
+                </h2>
+              </div>
+            </div>
+          </div>
+          <div class="col-span-1">
+            <div class="relative overflow-hidden">
+              <img
+                class="aspect-288/384 object-cover w-full"
+                src="https://placehold.co/600x400"
+              />
+              <div
+                class="absolute bottom-0 left-0 w-full h-1/3 bg-linear-to-t from-black/80 via-black/40 to-transparents"
+              ></div>
+              <div class="absolute bottom-0 left-0 p-4 pb-2">
+                <h1 class="text-white text-[15px] pl-3 font-bold">
+                  Chính sách quản lý
+                </h1>
+                <h2
+                  class="text-white font-bold text-[18px] px-3 font-['Times_New_Roman']"
+                >
+                  Bảo vệ môi trường trong hoạt động VHTTDL: Cơ hội và thách thức
+                  trong tình hình mới
+                </h2>
+              </div>
+            </div>
+          </div>
+          <div class="col-span-1">
+            <div class="relative overflow-hidden">
+              <img
+                class="aspect-288/384 object-cover w-full"
+                src="https://placehold.co/600x400"
+              />
+              <div
+                class="absolute bottom-0 left-0 w-full h-1/3 bg-linear-to-t from-black/80 via-black/40 to-transparents"
+              ></div>
+              <div class="absolute bottom-0 left-0 p-4 pb-2">
+                <h1 class="text-white text-[15px] pl-3 font-bold">
+                  Chính sách quản lý
+                </h1>
+                <h2
+                  class="text-white font-bold text-[18px] px-3 font-['Times_New_Roman']"
+                >
+                  Bảo vệ môi trường trong hoạt động VHTTDL: Cơ hội và thách thức
+                  trong tình hình mới
+                </h2>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="pt-20">
+        <h1
+          class="text-[30px] hover:text-red-700 font-bold font-['Times_New_Roman'] border-b border-gray-300 pb-2"
+        >
+          VĂN MINH ĐÔ THỊ
+        </h1>
+        <div class="gap-8 grid grid-cols-3">
+          <div class="col-span-1 pt-6">
+            <img
+              src="https://placehold.co/600x400"
+              class="aspect-379/213 object-cover"
+            />
+            <a
+              class="text-[20px] font-['Times_New_Roman'] hover:text-red-700 font-semibold"
+              >Kỳ vọng nâng cao hạ tầng giao thông từ cầu trăm tỉ đồng nối đôi
+              bờ sông Cầu</a
+            >
+          </div>
+          <div class="col-span-1 pt-6">
+            <img
+              src="https://placehold.co/600x400"
+              class="aspect-379/213 object-cover"
+            />
+            <a
+              class="text-[20px] font-['Times_New_Roman'] hover:text-red-700 font-semibold"
+              >Lãng quên “Miếu Đô Thành Hoàng” ở kinh thành Huế?</a
+            >
+          </div>
+          <div class="col-span-1 pt-6">
+            <img
+              src="https://placehold.co/600x400"
+              class="aspect-379/213 object-cover"
+            />
+            <a
+              class="text-[20px] font-['Times_New_Roman'] hover:text-red-700 font-semibold"
+              >Giao thông Hà Nội sáng 4.12: Vành đai 3 có xe chết máy, Nguyễn
+              Trãi đông chậm</a
+            >
+          </div>
+        </div>
+      </div>
+      <div class="pt-20 flex">
+        <div class="w-193.25">
+          <h1
+            class="text-[30px] hover:text-red-700 font-bold font-['Times_New_Roman'] border-b border-gray-300 pb-2"
+          >
+            NGHỆ THUẬT
+          </h1>
+          <div class="flex">
+            <div class="pt-6 w-114.5 pr-10">
+              <img
+                class="aspect-458/573 object-cover h-143.25"
+                src="https://placehold.co/600x400"
+              />
+              <a class="pt-3 text-[14px] text-red-500 block">SÂN KHẤU MÚA</a>
+              <br />
+              <a class="font-bold font-['Times_New_Roman'] text-[30px] block"
+                >Tối nay (4.12), bế mạc Liên hoan Múa rối quốc tế 2026</a
+              >
+            </div>
+            <div class="w-80 pt-6">
+              <div>
+                <h1 class="text-red-700 font-bold text-[14px] pb-2">
+                  VĂN HÓA, DU LỊCH DÂN TỘC THIỂU SỐ
+                </h1>
+                <h2
+                  class="hover:text-red-700 text-[22px] pb-4 border-b border-gray-300 font-['Times_New_Roman'] font-bold"
+                >
+                  Thanh âm Sli níu giữ hồn văn hóa người Nùng ở Thái Nguyên
+                </h2>
+              </div>
+              <div>
+                <h1 class="text-red-700 font-bold text-[14px] pb-2">
+                  SÂN KHẤU - MÚA
+                </h1>
+                <h2
+                  class="hover:text-red-700 text-[22px] pb-4 border-b border-gray-300 font-['Times_New_Roman'] font-bold"
+                >
+                  Hậu trường Liên hoan Múa rối quốc tế 2026: Nghệ sĩ tập tới
+                  1h30 sáng, đổi vai “thần tốc” trong 15 giây
+                </h2>
+              </div>
+              <div>
+                <h1 class="text-red-700 font-bold text-[14px] pb-2">ÂM NHẠC</h1>
+                <h2
+                  class="hover:text-red-700 text-[22px] pb-4 border-b border-gray-300 font-['Times_New_Roman'] font-bold"
+                >
+                  Lê Xuân Nghi ra mắt MV “Việt Nam bước vào kỷ nguyên mới”
+                </h2>
+              </div>
+              <div>
+                <h1 class="text-red-700 font-bold text-[14px] pb-2">
+                  THỂ THAO TRONG NƯỚC
+                </h1>
+                <h2
+                  class="hover:text-red-700 text-[22px] pb-4 border-b border-gray-300 font-['Times_New_Roman'] font-bold"
+                >
+                  Mở đăng ký 1.000 vé miễn phí dự Lễ bế mạc Đại hội Thể thao
+                  toàn quốc lần thứ X
+                </h2>
+              </div>
+              <div>
+                <h1 class="text-red-700 font-bold text-[14px] pb-2">ÂM NHẠC</h1>
+                <h2
+                  class="hover:text-red-700 text-[22px] pb-4 border-b border-gray-300 font-['Times_New_Roman'] font-bold"
+                >
+                  Cô bé giành giải Nhất Music Festival 2026 làm Đại sứ âm nhạc
+                  học đường
+                </h2>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="pl-10 w-full">
+          <h1
+            class="text-[30px] hover:text-red-700 font-bold font-['Times_New_Roman'] border-b border-gray-300 pb-2"
+          >
+            ĐỌC NHIỀU
+          </h1>
+          <aside>
+            <div id="tin-doc-nhieu" class="divide-y divide-gray-300"></div>
+            <template id="tin-doc-nhieu-template">
+              <div class="flex gap-4 py-4">
+                <div
+                  data-rank
+                  class="w-12 shrink-0 font-serif italic text-[60px] leading-none text-transparent [-webkit-text-stroke:1.5px_#b91c28]"
+                ></div>
+
+                <div class="flex-1">
+                  <p class="font-sans text-[15px] text-gray-500">
+                    <span data-date></span> · <span data-category></span>
+                  </p>
+                  <a
+                    data-title
+                    href="#"
+                    class="mt-2 block font-serif font-bold text-[20px] leading-snug text-gray-900 hover:text-red-700"
+                  ></a>
+                </div>
+              </div>
+            </template>
+          </aside>
+        </div>
+      </div>
+      <div class="pt-20">
+        <h1
+          class="text-[30px] hover:text-red-700 font-bold font-['Times_New_Roman'] border-b border-gray-300 pb-2"
+        >
+          CHUYÊN ĐỀ
+        </h1>
+        <div class="pt-8 flex">
+          <div class="h-142.5 w-170 bg-white pr-12">
+            <div class="p-12 flex flex-col">
+              <a class="font-bold text-red-700 text-[12px] pb-5">CHUYÊN ĐỀ</a>
+              <a class="font-bold text-[40px] font-['Times_New_Roman'] pb-6"
+                >Đại hội Thể thao toàn quốc lần thứ X</a
+              >
+              <a class="text-[12px] pb-5 text-gray-500"
+                >Cập nhật 07/12/2026 08:55</a
+              >
+              <div class="py-3 border-t border-gray-300 flex">
+                <p
+                  class="font-['Times_New_Roman'] text-[16px] h-5 w-16 font-bold mr-3"
+                >
+                  07/12
+                </p>
+                <p class="h-5 w-18 mr-3">08:55</p>
+                <p class="text-[20px] font-['Times_New_Roman'] font-bold">
+                  Lịch thi đấu bóng chuyền Đại hội Thể thao toàn quốc 2026 hôm
+                  nay 7.12
+                </p>
+              </div>
+              <div class="py-3 border-t border-gray-300 flex">
+                <p
+                  class="font-['Times_New_Roman'] text-[16px] h-5 w-16 font-bold mr-3"
+                >
+                  07/12
+                </p>
+                <p class="h-5 w-18 mr-3">08:55</p>
+                <p class="text-[20px] font-['Times_New_Roman'] font-bold">
+                  Lịch thi đấu bóng chuyền Đại hội Thể thao toàn quốc 2026 hôm
+                  nay 7.12
+                </p>
+              </div>
+              <div class="py-3 border-t border-gray-300 flex">
+                <p
+                  class="font-['Times_New_Roman'] text-[16px] h-5 w-16 font-bold mr-3"
+                >
+                  07/12
+                </p>
+                <p class="h-5 w-18 mr-3">08:55</p>
+                <p class="text-[20px] font-['Times_New_Roman'] font-bold">
+                  Lịch thi đấu bóng chuyền Đại hội Thể thao toàn quốc 2026 hôm
+                  nay 7.12
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="pl-8">
+            <a
+              class="font-['Times_New_Roman'] text-[18px] text-gray-600 pb-3 border-b border-gray-300 block"
+            >
+              Chuyên đề khác
+            </a>
+            <div class="py-6 border-b border-gray-300 w-full">
+              <p class="font-['Times_New_Roman'] text-[24px] font-bold pb-2.5">
+                Thanh âm Việt Nam
+              </p>
+              <p class="text-[14px] pb-2.5">
+                Mới: Thanh âm Sli níu giữ hồn văn hóa người Nùng ở Thái Nguyên
+              </p>
+              <p class="text-[12px] text-gray-500">Cập nhật 04/12/2026 09:37</p>
+            </div>
+            <div class="py-6 border-b border-gray-300 w-full">
+              <p class="font-['Times_New_Roman'] text-[24px] font-bold pb-2.5">
+                Thanh âm Việt Nam
+              </p>
+              <p class="text-[14px] pb-2.5">
+                Mới: Thanh âm Sli níu giữ hồn văn hóa người Nùng ở Thái Nguyên
+              </p>
+              <p class="text-[12px] text-gray-500">Cập nhật 04/12/2026 09:37</p>
+            </div>
+            <div class="py-6 border-b w-full">
+              <p class="font-['Times_New_Roman'] text-[24px] font-bold pb-2.5">
+                Thanh âm Việt Nam
+              </p>
+              <p class="text-[14px] pb-2.5">
+                Mới: Thanh âm Sli níu giữ hồn văn hóa người Nùng ở Thái Nguyên
+              </p>
+              <p class="text-[12px] text-gray-500">Cập nhật 04/12/2026 09:37</p>
+            </div>
+            <div class="flex py-4">
+              Xem tất cả chuyên đề
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-arrow-right preview-icon"
+              >
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="pt-20 grid grid-cols-3 gap-8">
+        <div class="col-span-1">
+          <h1
+            class="text-[26px] hover:text-red-700 font-bold font-['Times_New_Roman'] border-b border-gray-300 pb-2"
+          >
+            DÂN TỘC - TÔN GIÁO
+          </h1>
+          <img
+            src="https://placehold.co/600x400 "
+            class="pb-3 pt-4 aspect-3/2 object-cover"
+          />
+          <h1 class="text-[20px] font-bold font-['Times_New_Roman']">
+            Khi nhà Rông Bana vươn mái giữa miền trung du Thái Nguyên
+          </h1>
+          <a
+            class="text-[16px] font-medium pt-4 pb-3 border-t border-gray-300 block"
+            >Những vật dụng bình dị kể chuyện văn hóa người Mường xứ Thanh</a
+          >
+          <a
+            class="text-[16px] font-medium pt-4 pb-3 border-t border-gray-300 block"
+            >Ước vọng bình an trong Lễ cầu may của người Sán Chỉ</a
+          >
+          <a
+            class="text-[16px] font-medium pt-4 pb-3 border-t border-gray-300 block"
+            >Quảng Trị: Giữ làn điệu, tiếng chiêng ở Tân Lập</a
+          >
+        </div>
+        <div class="col-span-1">
+          <h1
+            class="text-[26px] hover:text-red-700 font-bold font-['Times_New_Roman'] border-b border-gray-300 pb-2"
+          >
+            DÂN TỘC - TÔN GIÁO
+          </h1>
+          <img
+            src="https://placehold.co/600x400 "
+            class="pb-3 pt-4 aspect-3/2 object-cover"
+          />
+          <h1 class="text-[20px] font-bold font-['Times_New_Roman']">
+            Khi nhà Rông Bana vươn mái giữa miền trung du Thái Nguyên
+          </h1>
+          <a
+            class="text-[16px] font-medium pt-4 pb-3 border-t border-gray-300 block"
+            >Những vật dụng bình dị kể chuyện văn hóa người Mường xứ Thanh</a
+          >
+          <a
+            class="text-[16px] font-medium pt-4 pb-3 border-t border-gray-300 block"
+            >Ước vọng bình an trong Lễ cầu may của người Sán Chỉ</a
+          >
+          <a
+            class="text-[16px] font-medium pt-4 pb-3 border-t border-gray-300 block"
+            >Quảng Trị: Giữ làn điệu, tiếng chiêng ở Tân Lập</a
+          >
+        </div>
+        <div class="col-span-1">
+          <h1
+            class="text-[26px] hover:text-red-700 font-bold font-['Times_New_Roman'] border-b border-gray-300 pb-2"
+          >
+            DÂN TỘC - TÔN GIÁO
+          </h1>
+          <img
+            src="https://placehold.co/600x400 "
+            class="pb-3 pt-4 aspect-3/2 object-cover"
+          />
+          <h1 class="text-[20px] font-bold font-['Times_New_Roman']">
+            Khi nhà Rông Bana vươn mái giữa miền trung du Thái Nguyên
+          </h1>
+          <a
+            class="text-[16px] font-medium pt-4 pb-3 border-t border-gray-300 block"
+            >Những vật dụng bình dị kể chuyện văn hóa người Mường xứ Thanh</a
+          >
+          <a
+            class="text-[16px] font-medium pt-4 pb-3 border-t border-gray-300 block"
+            >Ước vọng bình an trong Lễ cầu may của người Sán Chỉ</a
+          >
+          <a
+            class="text-[16px] font-medium pt-4 pb-3 border-t border-gray-300 block"
+            >Quảng Trị: Giữ làn điệu, tiếng chiêng ở Tân Lập</a
+          >
+        </div>
+      </div>
+      <div class="pt-20">
+        <h1
+          class="text-[26px] hover:text-red-700 font-bold font-['Times_New_Roman'] border-b border-gray-300 pb-2"
+        >
+          KINH TẾ
+        </h1>
+        <div class="flex pt-6">
+          <img
+            class="h-98.5 w-175.25 aspect-701/394 object-cover pr-8"
+            src="https://placehold.co/600x400"
+          />
+          <div>
+            <div class="flex pb-4">
+              <img
+                class="h-20 w-30 aspect-3/2 object-cover"
+                src="https://placehold.co/600x400"
+              />
+              <a
+                class="block items-center text-[18px] font-bold font-['Times_New_Roman'] p-4 hover:text-red-700"
+                >Chợ Mới gắn phát triển văn hóa với nông thôn mới bền vững</a
+              >
+            </div>
+            <div class="flex pb-4">
+              <img
+                class="h-20 w-30 aspect-3/2 object-cover"
+                src="https://placehold.co/600x400"
+              />
+              <a
+                class="block items-center text-[18px] font-bold font-['Times_New_Roman'] p-4 hover:text-red-700"
+                >Chợ Mới gắn phát triển văn hóa với nông thôn mới bền vững</a
+              >
+            </div>
+            <div class="flex pb-4">
+              <img
+                class="h-20 w-30 aspect-3/2 object-cover"
+                src="https://placehold.co/600x400"
+              />
+              <a
+                class="block items-center text-[18px] font-bold font-['Times_New_Roman'] p-4 hover:text-red-700"
+                >Chợ Mới gắn phát triển văn hóa với nông thôn mới bền vững</a
+              >
+            </div>
+            <div class="flex pb-4">
+              <img
+                class="h-20 w-30 aspect-3/2 object-cover"
+                src="https://placehold.co/600x400"
+              />
+              <a
+                class="block items-center text-[18px] font-bold font-['Times_New_Roman'] p-4 hover:text-red-700"
+                >Chợ Mới gắn phát triển văn hóa với nông thôn mới bền vững</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h1
+          class="text-[26px] hover:text-red-700 font-bold font-['Times_New_Roman'] border-b border-gray-300 pb-2"
+        >
+          GIẢI TRÍ
+        </h1>
+        <div class="grid grid-cols-4 gap-6">
+          <div class="col-span-1 pt-6">
+            <img
+              src="https://placehold.co/600x400"
+              class="aspect-5/8 object-cover"
+            />
+            <a class="text-[20px] font-bold font-['Times_New_Roman'] block py-2"
+              >Jennie nối dài thành tích tại Billboard nhờ album nhạc game “GTA
+              6”</a
+            >
+          </div>
+          <div class="col-span-1 pt-6">
+            <img
+              src="https://placehold.co/600x400"
+              class="aspect-5/8 object-cover"
+            />
+            <a class="text-[20px] font-bold font-['Times_New_Roman'] block py-2"
+              >Jennie nối dài thành tích tại Billboard nhờ album nhạc game “GTA
+              6”</a
+            >
+          </div>
+          <div class="col-span-1 pt-6">
+            <img
+              src="https://placehold.co/600x400"
+              class="aspect-5/8 object-cover"
+            />
+            <a class="text-[20px] font-bold font-['Times_New_Roman'] block py-2"
+              >Jennie nối dài thành tích tại Billboard nhờ album nhạc game “GTA
+              6”</a
+            >
+          </div>
+          <div class="col-span-1 pt-6">
+            <img
+              src="https://placehold.co/600x400"
+              class="aspect-5/8 object-cover"
+            />
+            <a class="text-[20px] font-bold font-['Times_New_Roman'] block py-2"
+              >Jennie nối dài thành tích tại Billboard nhờ album nhạc game “GTA
+              6”</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="bg-[#EFEAE1] pt-20">
+      <div class="w-300 mx-auto py-16 grid grid-cols-2 gap-16">
+        <div class="col-span-1">
+          <h1
+            class="text-[26px] hover:text-red-700 font-bold font-['Times_New_Roman'] border-b pb-2"
+          >
+            BÁO IN
+          </h1>
+          <div class="gap-8 pt-6 flex">
+            <img
+              class="h-82.5 aspect-2/3 object-cover"
+              src="https://placehold.co/600x400"
+            />
+            <div>
+              <a class="block pb-4">Số 129 - tháng 8</a>
+              <a class="block pb-3">Phát hành 01908231</a>
+              <div
+                class="bg-black w-76.5 p-3 flex items-center justify-center text-white text-[14px] font-bold hover:bg-red-700"
+              >
+                Đọc báo in
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-span-1">
+          <h1
+            class="text-[26px] hover:text-red-700 font-bold font-['Times_New_Roman'] border-b pb-2"
+          >
+            PODCAST
+          </h1>
+          <div class="flex border-b border-gray-300">
+            <div class="py-6 pr-14 h-10 w-10 hover:text-red-700">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="40"
+                height="40"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-circle-play preview-icon"
+              >
+                <path
+                  d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z"
+                />
+                <circle cx="12" cy="12" r="10" />
+              </svg>
+            </div>
+            <a
+              class="py-4 block hover:text-red-700 font-semibold text-[20px] font-['Times_New_Roman']"
+              >Bắc Hà tổ chức Festival mùa đông 2026: Nâng tầm thương hiệu “Cao
+              nguyên trắng”
+            </a>
+          </div>
+          <div class="flex border-b border-gray-300">
+            <div class="py-6 pr-14 h-10 w-10 hover:text-red-700">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="40"
+                height="40"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-circle-play preview-icon"
+              >
+                <path
+                  d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z"
+                />
+                <circle cx="12" cy="12" r="10" />
+              </svg>
+            </div>
+            <a
+              class="py-4 block hover:text-red-700 font-semibold text-[20px] font-['Times_New_Roman']"
+              >Tạo động lực cho công nghiệp văn hóa từ “thẻ văn hóa quốc gia“
+            </a>
+          </div>
+          <div class="flex border-b border-gray-300">
+            <div class="py-6 pr-14 h-10 w-10 hover:text-red-700">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="40"
+                height="40"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-circle-play preview-icon"
+              >
+                <path
+                  d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z"
+                />
+                <circle cx="12" cy="12" r="10" />
+              </svg>
+            </div>
+            <a
+              class="py-4 block hover:text-red-700 font-semibold text-[20px] font-['Times_New_Roman']"
+              >Google nâng cấp AI Search: Báo điện tử đứng trước làn sóng tiếp
+              cận mới
+            </a>
+          </div>
+          <div class="flex border-b border-gray-300">
+            <div class="py-6 pr-14 h-10 w-10 hover:text-red-700">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="40"
+                height="40"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-circle-play preview-icon"
+              >
+                <path
+                  d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z"
+                />
+                <circle cx="12" cy="12" r="10" />
+              </svg>
+            </div>
+            <a
+              class="py-4 block hover:text-red-700 font-semibold text-[20px] font-['Times_New_Roman']"
+              >Âm thanh:“Kỳ Yến – Bữa tiệc diệu kỳ”: Sản phẩm du lịch kinh tế
+              đêm mới của Hà Nội
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="w-300 mx-auto">
+      <div class="grid grid-cols-2 pt-20 gap-12">
+        <div class="col-span-1">
+          <h1
+            class="text-[26px] hover:text-red-700 font-bold font-['Times_New_Roman'] border-b pb-2"
+          >
+            PODCAST
+          </h1>
+          <div class="flex py-4">
+            <img
+              class="aspect-4/3 object-cover h-37.5 mr-4"
+              src="https://placehold.co/600x400"
+            />
+            <a
+              class="block text-[22px] font-semibold font-['Times_New_Roman'] hover:text-red-700"
+              >Hơn 10.000 người bị lừa mua bán kỳ nghỉ</a
+            >
+          </div>
+          <a
+            class="pt-3 mt-3 border-t border-gray-300 block text-[16px] font-medium hover:text-red-700"
+            >Thái Nguyên mở cao điểm chống buôn lậu dịp Tết Đinh Mùi 2027</a
+          >
+          <a
+            class="pt-3 mt-3 border-t border-gray-300 block text-[16px] font-medium hover:text-red-700"
+            >Khởi tố 2 bị can trong vụ mua bán người dưới 16 tuổi tại cơ sở
+            karaoke</a
+          >
+          <a
+            class="pt-3 mt-3 border-t border-gray-300 block text-[16px] font-medium hover:text-red-700"
+            >Hóa chất làm pháo đội lốt “bột tẩy rong rêu”, lọt vào tay học
+            sinh</a
+          >
+        </div>
+        <div class="col-span-1">
+          <h1
+            class="text-[26px] hover:text-red-700 font-bold font-['Times_New_Roman'] border-b pb-2"
+          >
+            BẠN ĐỌC
+          </h1>
+          <div class="flex py-4">
+            <img
+              class="aspect-4/3 object-cover h-37.5 mr-4"
+              src="https://placehold.co/600x400"
+            />
+            <a
+              class="block text-[22px] font-semibold font-['Times_New_Roman'] hover:text-red-700"
+              >Bí thư Tỉnh ủy Khánh Hòa chỉ đạo Thanh tra tỉnh làm rõ đơn tố cáo
+              liên quan đến thu hồi đất</a
+            >
+          </div>
+          <a
+            class="pt-3 mt-3 border-t border-gray-300 block text-[16px] font-medium hover:text-red-700"
+            >Đắk Lắk: Bãi rác Đắk Ánh quá tải, người dân bất an</a
+          >
+          <a
+            class="pt-3 mt-3 border-t border-gray-300 block text-[16px] font-medium hover:text-red-700"
+            >Khi người dân tin vào một dòng xác nhận</a
+          >
+          <a
+            class="pt-3 mt-3 border-t border-gray-300 block text-[16px] font-medium hover:text-red-700"
+            >Chủ đầu tư Nha Trang Diamond Resort lên tiếng về phản ánh lấn
+            biển</a
+          >
+        </div>
+      </div>
+      <div class="pt-20 grid grid-cols-3 gap-8">
+        <div class="col-span-1">
+          <h1
+            class="text-[26px] hover:text-red-700 font-bold font-['Times_New_Roman'] border-b pb-2"
+          >
+            NHỊP SỐNG SỐ
+          </h1>
+          <img
+            src="https://placehold.co/600x400"
+            class="py-4 object-cover aspect-3/2"
+          />
+          <h2
+            class="text-[22px] hover:text-red-700 font-['Times_New_Roman'] font-semibold"
+          >
+            Lần đầu tiên ứng dụng toàn bộ nền tảng số và trí tuệ nhân tạo trong
+            khám sức khỏe cộng đồng
+          </h2>
+          <a class="pt-3 mt-3 border-t border-gray-300 font-medium block"
+            >Doanh nghiệp châu Á lao đao trước làn sóng tấn công mạng</a
+          >
+          <a class="pt-3 mt-3 border-t border-gray-300 font-medium block"
+            >Có quy trình sử dụng AI, vì sao tòa soạn vẫn có nguy cơ đăng tin
+            sai?</a
+          >
+          <a class="pt-3 mt-3 border-t border-gray-300 font-medium block"
+            >Chuyển đổi số để nâng tầm hệ sinh thái du lịch thông minh</a
+          >
+        </div>
+        <div class="col-span-1">
+          <h1
+            class="text-[26px] hover:text-red-700 font-bold font-['Times_New_Roman'] border-b pb-2"
+          >
+            NHỊP SỐNG SỐ
+          </h1>
+          <img
+            src="https://placehold.co/600x400"
+            class="py-4 object-cover aspect-3/2"
+          />
+          <h2
+            class="text-[22px] hover:text-red-700 font-['Times_New_Roman'] font-semibold"
+          >
+            Lần đầu tiên ứng dụng toàn bộ nền tảng số và trí tuệ nhân tạo trong
+            khám sức khỏe cộng đồng
+          </h2>
+          <a class="pt-3 mt-3 border-t border-gray-300 font-medium block"
+            >Doanh nghiệp châu Á lao đao trước làn sóng tấn công mạng</a
+          >
+          <a class="pt-3 mt-3 border-t border-gray-300 font-medium block"
+            >Có quy trình sử dụng AI, vì sao tòa soạn vẫn có nguy cơ đăng tin
+            sai?</a
+          >
+          <a class="pt-3 mt-3 border-t border-gray-300 font-medium block"
+            >Chuyển đổi số để nâng tầm hệ sinh thái du lịch thông minh</a
+          >
+        </div>
+        <div class="col-span-1">
+          <h1
+            class="text-[26px] hover:text-red-700 font-bold font-['Times_New_Roman'] border-b pb-2"
+          >
+            NHỊP SỐNG SỐ
+          </h1>
+          <img
+            src="https://placehold.co/600x400"
+            class="py-4 object-cover aspect-3/2"
+          />
+          <h2
+            class="text-[22px] hover:text-red-700 font-['Times_New_Roman'] font-semibold"
+          >
+            Lần đầu tiên ứng dụng toàn bộ nền tảng số và trí tuệ nhân tạo trong
+            khám sức khỏe cộng đồng
+          </h2>
+          <a class="pt-3 mt-3 border-t border-gray-300 font-medium block"
+            >Doanh nghiệp châu Á lao đao trước làn sóng tấn công mạng</a
+          >
+          <a class="pt-3 mt-3 border-t border-gray-300 font-medium block"
+            >Có quy trình sử dụng AI, vì sao tòa soạn vẫn có nguy cơ đăng tin
+            sai?</a
+          >
+          <a class="pt-3 mt-3 border-t border-gray-300 font-medium block"
+            >Chuyển đổi số để nâng tầm hệ sinh thái du lịch thông minh</a
+          >
+        </div>
+      </div>
+      <div class="pt-20">
+        <p class="text-[12px] text-gray-500 font-semibold flex items-center">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="12"
+            height="12"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="lucide lucide-square preview-icon"
+          >
+            <rect width="18" height="18" x="3" y="3" rx="2" />
+          </svg>
+          LIÊN KẾT ĐỐI TÁC
+        </p>
+        <div class="grid grid-cols-3 gap-4">
+          <div class="bg-white divide-y p-4 col-span-1 h-30">
+            <a class="block py-2 text-[12px]"
+              ><strong>Hộp quà tết doanh nghiệp</strong> 2027 uy tín chất
+              lượng</a
+            >
+            <a class="block py-2 text-[12px]"
+              ><strong>Máy làm đá newcool</strong></a
+            >
+            <a class="block py-2 text-[12px]"
+              >Xưởng <strong> may đồng phục nhà hàng giá rẻ</strong> ở Hà Nội</a
+            >
+          </div>
+
+          <div
+            class="scroll-box h-30 overflow-y-auto bg-white border border-gray-300 p-4 divide-y col-span-1"
+          >
+            <div class="font-bold text-[12px] py-2">thời tiết</div>
+            <div class="font-bold text-[12px] py-2">Triton Crown</div>
+            <div class="font-bold text-[12px] py-2">Vé Du Thuyền</div>
+            <div class="font-bold text-[12px] py-2">Mục thứ 4</div>
+            <div class="font-bold text-[12px] py-2">Mục thứ 5</div>
+          </div>
+          <div
+            class="scroll-box h-30 overflow-y-auto bg-white border border-gray-300 p-4 divide-y col-span-1"
+          >
+            <div class="font-bold text-[12px] py-2">thời tiết</div>
+            <div class="font-bold text-[12px] py-2">Triton Crown</div>
+            <div class="font-bold text-[12px] py-2">Vé Du Thuyền</div>
+            <div class="font-bold text-[12px] py-2">Vinhomes Hạ Long Xanh</div>
+            <div class="font-bold text-[12px] py-2">
+              Công Ty TNHH Lữ Hành <strong>Đại Việt Tourist</strong>
+            </div>
+            <div class="font-bold text-[12px] py-2">Shop Hoa Linh Flower</div>
+            <div class="font-bold text-[12px] py-2">
+              Tìm hiểu đái tháo đường
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="bg-#EFEAE1 mt-20 border-t">
+      <div class="w-300 mx-auto flex gap-10">
+        <div class="h-78.5 w-89.5 pt-12">
+          <div class="pt-12">
+            <img
+              class="h-10"
+              src="https://cdn.baovanhoa.vn/web/vendor/logo-full.v1.svg"
+            />
+          </div>
+        </div>  
+      </div>
+    </section>
+    <script>
+
+  async function taiTrangChu() {
+    try {
+
+      // Gọi API đã tạo ở bước 6
+      const res = await fetch("/api/trang-chu");
+
+      const kq = await res.json();
+
+      if (!res.ok || !kq.ok) {
+        console.error("Không thể tải dữ liệu trang chủ");
+        return;
+      }
+
+      // Lấy danh sách bài viết
+      const danhSach = kq.data;
+
+      // Hiển thị slider đầu trang
+      hienThiSlider(danhSach);
+
+      // Hiển thị 4 tin dưới slider
+      hienThiTinDuoiSlider(danhSach);
+
+    } catch (error) {
+      console.error("Lỗi tải trang chủ:", error);
+    }
+  }
+
+
+  function hienThiSlider(danhSach) {
+
+    const cacO = document.querySelectorAll(
+      "#slider-chinh .splide__slide:not(.is-clone)"
+    );
+
+    const danhSachSlider = danhSach.filter(
+      bai => bai.vi_tri === "slide"
+    );
+
+    danhSachSlider.forEach(bai => {
+
+      const index = Number(bai.thu_tu) - 1;
+
+      const o = cacO[index];
+
+      if (!o) return;
+
+      const tieuDe = o.querySelector("h2");
+      const anh = o.querySelector("img");
+
+      if (tieuDe) {
+        tieuDe.textContent = bai.tieu_de;
+      }
+
+      if (anh && bai.anh_dai_dien) {
+        anh.src = bai.anh_dai_dien;
+        anh.alt = bai.tieu_de;
+      }
+
+    });
+  }
+
+
+function hienThiTinDuoiSlider(danhSach) {
+
+    const cacO = document.querySelectorAll(
+        "#tin-duoi-slider > button"
+    );
+
+    const danhSachTin = danhSach.filter(
+        bai => bai.vi_tri === "duoi_slide"
+    );
+
+
+    danhSachTin.forEach(bai => {
+
+
+        const index = Number(bai.thu_tu) - 1;
+
+        const o = cacO[index];
+
+        if (!o) return;
+
+        const tieuDe = o.querySelector("a");
+
+        if (tieuDe) {
+            tieuDe.textContent = bai.tieu_de;
+        }
+
+    });
+}
+
+  document.addEventListener("DOMContentLoaded", taiTrangChu);
+
+</script>
+  </body>
+</html>

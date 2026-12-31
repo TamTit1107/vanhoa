@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./output.css" />
+  </head>
+  <body class="flex min-h-screen bg-gray-100">
+    <aside class="w-56 bg-[#152340] px-4 py-4 text-white">
+      <h1 class="text-[20px] font-semibold pb-6">Báo Lá Cải</h1>
+      <a href="quantri.html" class="block rounded-xl bg-blue-600 px-4 py-3"
+        >Bài viết</a
+      >
+    </aside>
+
+    <form id="form-bai-viet" class="flex-1 p-8 flex flex-col gap-5">
+      <div class="flex items-center justify-between">
+        <div>
+          <a href="quantri.html" class="text-blue-600">← Tất cả bài viết</a>
+          <h2 class="text-[24px] font-semibold">Viết bài mới</h2>
+        </div>
+        <div class="flex gap-3">
+          <button
+            name="hanh_dong"
+            value="ban_nhap"
+            class="rounded-xl border border-gray-300 bg-white px-5 py-3"
+          >
+            Lưu nháp
+          </button>
+          <button
+            name="hanh_dong"
+            value="da_dang"
+            class="rounded-xl bg-blue-600 px-5 py-3 text-white"
+          >
+            Đăng bài
+          </button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-3 gap-4">
+        <section class="col-span-2 flex flex-col gap-4 rounded-xl bg-white p-5">
+          <label class="font-medium">Tiêu đề</label>
+          <input
+            name="tieu_de"
+            required
+            class="rounded-xl border border-gray-300 p-3 text-[20px] font-semibold"
+          />
+          <label class="font-medium">Sapo (tóm tắt ngắn)</label>
+          <textarea
+            name="tom_tat"
+            rows="3"
+            class="rounded-xl border border-gray-300 p-3"
+          ></textarea>
+          <label class="font-medium">Nội dung</label>
+          <textarea
+            name="noi_dung"
+            rows="18"
+            required
+            class="rounded-xl border border-gray-300 p-4"
+          ></textarea>
+        </section>
+
+        <aside id="cot-phai" class="flex flex-col gap-4">
+          <section class="rounded-xl bg-white p-5 flex flex-col gap-3">
+            <h3 class="font-semibold">Xuất bản</h3>
+            <label>Trạng thái</label>
+            <select
+              name="trang_thai"
+              class="rounded-xl border border-gray-300 p-3"
+            >
+              <option value="ban_nhap">Nháp</option>
+              <option value="da_dang">Đã đăng</option>
+              <option value="da_go">Đã gỡ</option>
+            </select>
+            <label>Chuyên mục</label>
+            <select
+              name="ma_chuyen_muc"
+              required
+              class="rounded-xl border border-gray-300 p-3"
+            >
+              <option value="">Chọn chuyên mục</option>
+            </select>
+
+            <!-- Vị trí hiển thị -->
+            <label for="vi_tri">Vị trí trên trang chủ</label>
+
+            <select
+              id="vi_tri"
+              name="vi_tri"
+              class="rounded-xl border border-gray-300 p-3"
+            >
+              <option value="">Không ghim lên trang chủ</option>
+
+              <optgroup label="Đầu trang">
+                <option value="slide">Slider đầu trang</option>
+                <option value="duoi_slide">Tin dưới slider</option>
+              </optgroup>
+
+              <optgroup label="Chính trị">
+                <option value="chinh_tri_lon">Chính trị - Ô lớn</option>
+                <option value="chinh_tri_nho">Chính trị - Ô nhỏ</option>
+              </optgroup>
+
+              <optgroup label="Văn hóa">
+                <option value="van_hoa_lon">Văn hóa - Ô lớn</option>
+                <option value="van_hoa_nho">Văn hóa - Ô nhỏ</option>
+              </optgroup>
+
+              <optgroup label="Thể thao">
+                <option value="the_thao_lon">Thể thao - Ô lớn</option>
+                <option value="the_thao_nho">Thể thao - Ô nhỏ</option>
+              </optgroup>
+
+              <optgroup label="Du lịch">
+                <option value="du_lich_lon">Du lịch - Ô lớn</option>
+                <option value="du_lich_nho">Du lịch - Ô nhỏ</option>
+              </optgroup>
+            </select>
+
+            <label for="thu_tu">Thứ tự hiển thị</label>
+
+            <select
+              id="thu_tu"
+              name="thu_tu"
+              class="rounded-xl border border-gray-300 p-3"
+              disabled
+            >
+              <option value="">Chọn thứ tự hiển thị</option>
+            </select>
+          </section>
+
+          <section class="rounded-xl bg-white p-5 flex flex-col gap-3">
+            <h3 class="font-semibold">Ảnh đại diện</h3>
+            <input
+              name="anh_dai_dien"
+              type="url"
+              placeholder="Dán link ảnh"
+              class="rounded-xl border border-gray-300 p-3"
+            />
+          </section>
+        </aside>
+      </div>
+    </form>
+    <script>
+      const form = document.querySelector("#form-bai-viet");
+      const id = new URLSearchParams(location.search).get("id");
+      const truong = [
+        "tieu_de",
+        "tom_tat",
+        "noi_dung",
+        "trang_thai",
+        "ma_chuyen_muc",
+        "anh_dai_dien",
+        "vi_tri",
+      ];
+
+      // Lấy phần tử vị trí và thứ tự
+      const viTri = document.querySelector("#vi_tri");
+      const thuTu = document.querySelector("#thu_tu");
+
+      // Khai báo số lượng ô của từng vị trí
+      const soLuongViTri = {
+        slide: 4,
+        duoi_slide: 4,
+
+        chinh_tri_lon: 1,
+        chinh_tri_nho: 3,
+
+        van_hoa_lon: 1,
+        van_hoa_nho: 4,
+
+        the_thao_lon: 1,
+        the_thao_nho: 4,
+
+        du_lich_lon: 1,
+        du_lich_nho: 4,
+      };
+
+      // Hàm cập nhật danh sách thứ tự
+      function capNhatThuTu(thuTuCu = null) {
+        // Lấy vị trí đang chọn
+        const viTriDangChon = viTri.value;
+
+        // Lấy số lượng ô tương ứng
+        const soLuong = soLuongViTri[viTriDangChon] || 0;
+
+        // Xóa danh sách thứ tự cũ
+        thuTu.innerHTML = "";
+
+        // Nếu không ghim lên trang chủ
+        if (soLuong === 0) {
+          thuTu.add(new Option("Không cần chọn thứ tự", ""));
+          thuTu.disabled = true;
+          thuTu.required = false;
+          return;
+        }
+
+        // Mở khóa lựa chọn thứ tự
+        thuTu.disabled = false;
+        thuTu.required = true;
+
+        // Thêm lựa chọn mặc định
+        thuTu.add(new Option("Chọn thứ tự hiển thị", ""));
+
+        // Tạo danh sách các ô
+        for (let i = 1; i <= soLuong; i++) {
+          thuTu.add(new Option("Ô số " + i, i));
+        }
+
+        // Nếu chỉ có 1 ô thì tự động chọn
+        if (soLuong === 1) {
+          thuTu.value = "1";
+        }
+
+        // Khi sửa bài viết, hiển thị lại thứ tự cũ
+        if (thuTuCu && thuTuCu <= soLuong) {
+          thuTu.value = String(thuTuCu);
+        }
+      }
+
+      // Khi thay đổi vị trí thì cập nhật thứ tự
+      viTri.addEventListener("change", () => {
+        capNhatThuTu();
+      });
+
+      // Chạy khi mở trang
+      capNhatThuTu();
+
+      async function khoiTao() {
+        const cm = await (await fetch("/api/chuyen-muc")).json();
+        cm.data.forEach((c) => {
+          form.ma_chuyen_muc.add(new Option(c.ten_chuyen_muc, c.ma_chuyen_muc));
+        });
+
+        if (!id) return; // viết bài mới
+        const kq = await (await fetch("/api/bai-viet/" + id)).json();
+        if (!kq.ok) return alert(kq.message);
+        truong.forEach((t) => (form[t].value = kq.data[t] ?? ""));
+        capNhatThuTu(kq.data.thu_tu);
+        document.querySelector("h2").textContent = "Sửa bài viết";
+      }
+
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const bai = Object.fromEntries(new FormData(form));
+        if (e.submitter.value === "da_dang") bai.trang_thai = "da_dang";
+
+        if (!id) {
+          bai.ma_nguoi_tao = 1; // tạm thời, vì chưa có đăng nhập
+          if (bai.trang_thai === "da_dang")
+            bai.ngay_dang = new Date().toISOString();
+        }
+
+        const res = await fetch("/api/bai-viet" + (id ? "/" + id : ""), {
+          method: id ? "PUT" : "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(bai),
+        });
+        const kq = await res.json();
+        if (kq.ok) location.href = "quantri.html";
+        else alert(kq.message);
+      });
+
+      khoiTao();
+    </script>
+  </body>
+</html>

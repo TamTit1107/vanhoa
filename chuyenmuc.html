@@ -1,0 +1,870 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./output.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Roboto:wght@400;500&display=swap"
+    />
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"
+    ></script>
+    <script defer src="./logic.js"></script>
+  </head>
+  <body class="bg-[#F7F5F0]">
+    <section class="h-full max-h-37 w-full max-w-312 mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-3 border-b border-black py-8">
+        <div
+          class="col-span-1 self-center justify-self-start font-family font-bold font-['Times_New_Roman'] text-[20px]"
+        >
+          Thứ ngày tháng
+        </div>
+
+        <div class="col-span-1">
+          <img
+            class="h-full max-h-21 w-full max-w-62 items-center"
+            src="https://cdn.baovanhoa.vn/web/vendor/logo-full.v1.svg"
+          />
+        </div>
+        <div class="col-span-1 h-full max-h-12.5 text-right">
+          <div class="flex gap-10 justify-end">
+            <div class="hover:text-red-700">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-search preview-icon"
+              >
+                <path d="m21 21-4.34-4.34" />
+                <circle cx="11" cy="11" r="8" />
+              </svg>
+            </div>
+            <div class="flex hover:text-red-700">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-user-round preview-icon"
+              >
+                <circle cx="12" cy="8" r="5" />
+                <path d="M20 21a8 8 0 0 0-16 0" />
+              </svg>
+              <a>Đăng nhập</a>
+            </div>
+          </div>
+          <br />
+          <div class="flex gap-4 justify-end">
+            <a class="hover:text-red-700 font-normal">Báo in</a>
+            <a class="hover:text-red-700 font-normal">Podcast</a>
+            <a class="hover:text-red-700 font-normal">Mới nhất</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <nav
+      class="w-full max-w-300 hidden md:flex h-13.5 border-b border-gray-300 mx-auto"
+    >
+      <div
+        class="w-full mx-auto h-full flex items-center justify-between gap-1"
+      >
+        <a href="./index.html" class="transition flex items-center"
+          ><svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+            class="w-6 h-6"
+          >
+            <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z" />
+          </svg>
+        </a>
+        <div class="relative group h-full flex items-center">
+          <a
+            class="font-medium text-[16px] hover:text-red-700 whitespace-nowrap"
+            >Chính trị</a
+          >
+          <div
+            class="absolute top-full -left-4 z-50 hidden w-60 border-t-2 border-red-700 bg-[#FAF9F6] px-6 py-1 shadow-lg group-hover:block"
+          >
+            <span
+              class="absolute bottom-full left-7 h-0 w-0 border-x-[6px] border-b-[6px] border-x-transparent border-b-red-700"
+            ></span>
+
+            <ul class="divide-y divide-gray-300 text-[16px] text-gray-700">
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Thời sự</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Biển đảo Tổ quốc</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Văn hóa & Suy ngẫm</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="relative group h-full flex items-center">
+          <a
+            class="class="font-medium text-[16px] hover:text-red-700 whitespace-nowrap"
+            >Văn hóa</a
+          >
+          <div
+            class="absolute top-full -left-4 z-50 hidden w-60 border-t-2 border-red-700 bg-[#FAF9F6] px-6 py-1 shadow-lg group-hover:block"
+          >
+            <span
+              class="absolute bottom-full left-7 h-0 w-0 border-x-[6px] border-b-[6px] border-x-transparent border-b-red-700"
+            ></span>
+
+            <ul class="divide-y divide-gray-300 text-[16px] text-gray-700">
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Chính sách quản lý</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Di sản</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Văn hóa cơ sở</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Đời sống văn hóa</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Công nghiệp văn hóa</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="relative group h-full flex items-center">
+          <a
+            class="class="font-medium text-[16px] hover:text-red-700 whitespace-nowrap"
+            >Báo chí</a
+          >
+          <div
+            class="absolute top-full -left-4 z-50 hidden w-60 border-t-2 border-red-700 bg-[#FAF9F6] px-6 py-1 shadow-lg group-hover:block"
+          >
+            <span
+              class="absolute bottom-full left-7 h-0 w-0 border-x-[6px] border-b-[6px] border-x-transparent border-b-red-700"
+            ></span>
+
+            <ul class="divide-y divide-gray-300 text-[16px] text-gray-700">
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Chính sách quản lý</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Toàn cảnh báo chí</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Thông tin đối ngoại</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Văn hóa số</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Xử phạt hành chính</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="relative group h-full flex items-center">
+          <a
+            class="class="font-medium text-[16px] hover:text-red-700 whitespace-nowrap"
+            >Văn hóa</a
+          >
+          <div
+            class="absolute top-full -left-4 z-50 hidden w-60 border-t-2 border-red-700 bg-[#FAF9F6] px-6 py-1 shadow-lg group-hover:block"
+          >
+            <span
+              class="absolute bottom-full left-7 h-0 w-0 border-x-[6px] border-b-[6px] border-x-transparent border-b-red-700"
+            ></span>
+
+            <ul class="divide-y divide-gray-300 text-[16px] text-gray-700">
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Chính sách quản lý</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block "
+                  >Đời sống xuất bản, in và phát hành</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Văn hóa đọc</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Đọc sách</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Xử phạt vi phạm hành chính</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="relative group h-full flex items-center">
+          <a
+            class="class="font-medium text-[16px] hover:text-red-700 whitespace-nowrap"
+            >Thể thao</a
+          >
+          <div
+            class="absolute top-full -left-4 z-50 hidden w-60 border-t-2 border-red-700 bg-[#FAF9F6] px-6 py-1 shadow-lg group-hover:block"
+          >
+            <span
+              class="absolute bottom-full left-7 h-0 w-0 border-x-[6px] border-b-[6px] border-x-transparent border-b-red-700"
+            ></span>
+
+            <ul class="divide-y divide-gray-300 text-[16px] text-gray-700">
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Chính sách quản lý</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Thể thao trong nước</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Thể thao quốc tế</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Hậu trường</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Câu chuyện thể thao</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="relative group h-full flex items-center">
+          <a
+            class="class="font-medium text-[16px] hover:text-red-700 whitespace-nowrap"
+            >Du lịch</a
+          >
+          <div
+            class="absolute top-full -left-4 z-50 hidden w-60 border-t-2 border-red-700 bg-[#FAF9F6] px-6 py-1 shadow-lg group-hover:block"
+          >
+            <span
+              class="absolute bottom-full left-7 h-0 w-0 border-x-[6px] border-b-[6px] border-x-transparent border-b-red-700"
+            ></span>
+
+            <ul class="divide-y divide-gray-300 text-[16px] text-gray-700">
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Chính sách quản lý</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Điểm đến</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Khám phá</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Ẩm thực</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Du lịch Nông nghiệp - Nông thôn</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="relative group h-full flex items-center">
+          <a
+            class="class="font-medium text-[16px] hover:text-red-700 whitespace-nowrap"
+            >Gia đình</a
+          >
+          <div
+            class="absolute top-full -left-4 z-50 hidden w-60 border-t-2 border-red-700 bg-[#FAF9F6] px-6 py-1 shadow-lg group-hover:block"
+          >
+            <span
+              class="absolute bottom-full left-7 h-0 w-0 border-x-[6px] border-b-[6px] border-x-transparent border-b-red-700"
+            ></span>
+
+            <ul class="divide-y divide-gray-300 text-[16px] text-gray-700">
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Gia đình 360 Độ</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Chính sách quản lý</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Tâm sự chuyện nhà</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="relative group h-full flex items-center">
+          <a
+            class="class="font-medium text-[16px] hover:text-red-700 whitespace-nowrap"
+            >Nghệ thuật</a
+          >
+          <div
+            class="absolute top-full -left-4 z-50 hidden w-60 border-t-2 border-red-700 bg-[#FAF9F6] px-6 py-1 shadow-lg group-hover:block"
+          >
+            <span
+              class="absolute bottom-full left-7 h-0 w-0 border-x-[6px] border-b-[6px] border-x-transparent border-b-red-700"
+            ></span>
+
+            <ul class="divide-y divide-gray-300 text-[16px] text-gray-700">
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Văn học</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Điện ảnh</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Âm nhạc</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Sân khấu - Múa</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Mỹ thuật - Nhiếp ảnh</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="relative group h-full flex items-center">
+          <a
+            class="class="font-medium text-[16px] hover:text-red-700 whitespace-nowrap"
+            >Giải trí</a
+          >
+          <div
+            class="absolute top-full -left-4 z-50 hidden w-60 border-t-2 border-red-700 bg-[#FAF9F6] px-6 py-1 shadow-lg group-hover:block"
+          >
+            <span
+              class="absolute bottom-full left-7 h-0 w-0 border-x-[6px] border-b-[6px] border-x-transparent border-b-red-700"
+            ></span>
+
+            <ul class="divide-y divide-gray-300 text-[16px] text-gray-700">
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Truyền hình</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Thời trang</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Showbiz</a
+                >
+              </li>
+              <li class="py-2">
+                <a
+                  href="#"
+                  class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+                  >Cùng thư giãn</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="relative group h-full flex items-center">
+          <a
+            class="class="font-medium text-[16px] hover:text-red-700 whitespace-nowrap"
+            >Đời sống</a
+          >
+          <div
+            class="absolute top-full -left-4 z-50 hidden w-60 border-t-2 border-red-700 bg-[#FAF9F6] px-6 py-1 shadow-lg group-hover:block"
+          >
+            <span
+              class="absolute bottom-full left-7 h-0 w-0 border-x-[6px] border-b-[6px] border-x-transparent border-b-red-700"
+            ></span>
+
+            <ul class="divide-y divide-gray-300 text-[16px] text-gray-700">
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Giáo dục - Khoa học
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Y tế - Sức khỏe
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Bạn trẻ
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Lối sống
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Môi trường khí hậu
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Giao thông
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Xã hội
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Bảo vệ người tiêu dùng
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="relative group h-full flex items-center">
+          <a
+            class="class="font-medium text-[16px] hover:text-red-700 whitespace-nowrap"
+            >Kinh tế</a
+          >
+          <div
+            class="absolute top-full -left-4 z-50 hidden w-60 border-t-2 border-red-700 bg-[#FAF9F6] px-6 py-1 shadow-lg group-hover:block"
+          >
+            <span
+              class="absolute bottom-full left-7 h-0 w-0 border-x-[6px] border-b-[6px] border-x-transparent border-b-red-700"
+            ></span>
+
+            <ul class="divide-y divide-gray-300 text-[16px] text-gray-700">
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Doanh nghiệp
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Chứng khoán
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Địa phương
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Thị trường
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Nông thôn mới
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Hàng Việt Nam
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Bất động sản
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="relative group h-full flex items-center">
+          <a
+            class="class="font-medium text-[16px] hover:text-red-700 whitespace-nowrap"
+            >Dân tộc - Tôn giáo</a
+          >
+          <div
+            class="absolute top-full -left-4 z-50 hidden w-60 border-t-2 border-red-700 bg-[#FAF9F6] px-6 py-1 shadow-lg group-hover:block"
+          >
+            <span
+              class="absolute bottom-full left-7 h-0 w-0 border-x-[6px] border-b-[6px] border-x-transparent border-b-red-700"
+            ></span>
+
+            <ul class="divide-y divide-gray-300 text-[16px] text-gray-700">
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Đại đoàn kết
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Văn hóa - Xã hội vùng miền
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Văn hóa, du lịch dân tộc thiểu số
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Chuyên đề về dân tộc thiểu số và miền núi
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="relative group h-full flex items-center">
+          <a
+            class="class="font-medium text-[16px] hover:text-red-700 whitespace-nowrap"
+            >Chuyên đề</a
+          >
+          <div
+            class="absolute top-full -left-4 z-50 hidden w-60 border-t-2 border-red-700 bg-[#FAF9F6] px-6 py-1 shadow-lg group-hover:block"
+          >
+            <span
+              class="absolute bottom-full left-7 h-0 w-0 border-x-[6px] border-b-[6px] border-x-transparent border-b-red-700"
+            ></span>
+
+            <ul class="divide-y divide-gray-300 text-[16px] text-gray-700">
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Học Tập và làm theo Bác
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Đời sống xanh 
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Việt Nam - Kỷ nguyên vươn mình
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Quy hoạch mạng lưới cơ sở VHTTDL tầm nhìn đến 2045
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Chương trình mục tiêu quốc gia về phát triển văn hóa
+              </li>
+              <li
+                href="#"
+                class="px-3  font-medium text-[16px] hover:text-red-700 hover:border-l-3 hover:border-red-700 block"
+              >
+                Xây dựng và bảo vệ nền tảng tư tưởng của Đảng
+              </li>
+            </ul>
+          </div>
+        </div>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          class="lucide lucide-menu preview-icon"
+        >
+          <path d="M4 5h16" />
+          <path d="M4 12h16" />
+          <path d="M4 19h16" />
+        </svg>
+      </div>
+    </nav>
+    <section class="w-300 mx-auto">
+      <div class="pt-6">
+        <span class="pt-4">
+          <a class="text-gray-500 text-[14px] pr-2">Trang chủ</a>/<a
+            class="text-[14px] pl-2"
+            >Chính trị</a
+          >
+        </span>
+        <h1
+          class="text-[50px] font-['Times_New_Roman'] font-black border-b w-full pt-6 pb-5"
+        >
+          CHÍNH TRỊ
+        </h1>
+        <span
+          class="h-12 gap-8 text-[15px] font-medium flex items-center border-b border-gray-300"
+        >
+          <a
+            class="relative flex h-full items-center text-red-700 after:absolute after:inset-x-0 after:bottom-0 after:h-px after:bg-red-700"
+            >Tất cả</a
+          ><a class="block hover:text-red-700">Biển đảo Tổ quốc</a
+          ><a class="block hover:text-red-700">Thời sự</a
+          ><a class="block hover:text-red-700">Văn hóa và suy ngẫm</a>
+        </span>
+      </div>
+      <div class="pt-10 gap-12 flex">
+        <div class="w-196">
+          <img
+            class="aspect-784/486 object-cover w-full"
+            src="https://placehold.co/600x400"
+          />
+          <h1 class="text-red-700 text-[14px] font-medium pt-4">Thời sự</h1>
+          <h2
+            class="font-semibold text-[43px] font-['Times_New_Roman'] hover:text-red-700"
+          >
+            Sức mạnh quốc gia được hun đúc từ văn hóa, truyền thống yêu nước, ý
+            chí tự lực, tự cường và tinh thần đại đoàn kết
+          </h2>
+          <p class="pt-3 text-[20px]">
+            VHO - Chiều 8.12, tại Hà Nội, Hội nghị người Việt Nam ở nước ngoài
+            toàn thế giới lần thứ 5 với chủ đề “Cộng đồng người Việt Nam ở nước
+            ngoài góp phần nâng cao sức mạnh tổng hợp quốc gia” đã chính thức
+            khai mạc. Tổng Bí thư, Chủ tịch nước Tô Lâm dự và phát biểu chỉ đạo
+            Hội nghị.
+          </p>
+        </div>
+        <div class="w-92">
+          <img
+            src="https://placehold.co/600x400"
+            class="aspect-368/245 object-cover"
+          />
+          <div class="pt-3 border-b border-gray-300 pb-6">
+            <h1 class="text-red-700">Thời sự</h1>
+            <a
+              class="block text-[22px] hover:text-red-700 font-['Times_New_Roman'] font-semibold"
+              >Kiều bào chung sức kiến tạo tương lai phát triển của đất nước</a
+            >
+          </div>
+          <div class="py-6 border-b border-gray-300">
+            <h1 class="text-red-700">Thời sự</h1>
+            <a
+              class="block text-[22px] hover:text-red-700 font-['Times_New_Roman'] font-semibold"
+              >Chủ tịch Quốc hội Trần Thanh Mẫn và phu nhân tới Astana, bắt đầu
+              chuyến thăm chính thức Kazakhstan</a
+            >
+          </div>
+          <div class="py-6 border-b border-gray-300">
+            <h1 class="text-red-700">Thời sự</h1>
+            <a
+              class="block text-[22px] hover:text-red-700 font-['Times_New_Roman'] font-semibold"
+              >Chiều nay khai mạc Hội nghị người Việt Nam ở nước ngoài toàn thế
+              giới lần thứ 5</a
+            >
+          </div>
+        </div>
+      </div>
+      <div class="pt-20">
+        <div class="w-196">
+          <h1
+            class="text-[24px] font-['Times_New_Roman'] border-b border-gray-300 w-full font-bold h-10"
+          >
+            Tin mới nhất
+          </h1>
+          <div class="flex">
+            <div class="border-t border-gray-300 flex py-6">
+              <img
+                class="aspect-230/158 h-39.5 object-cover pr-6"
+                src="https://placehold.co/600x400"
+              />
+              <div class="flex-col">
+                <a class="uppercase text-red-700 block text-[12px]  font-bold">Thời sự </a>
+                <a class="block text-[26px] font-bold font-['Times_New_Roman']">Việt Nam và Hoa Kỳ ký Tuyên bố chung về kết thúc đàm phán Hiệp định Thương mại đối ứng</a>
+                <p class="text-[16px]">VHO - Theo đặc phái viên TTXVN, chiều 14.12.2026 (giờ địa phương), nhân dịp Hội nghị Thượng đỉnh Nhóm các nền kinh tế phát triển và mới nổi hàng đầu thế giới (G20) tại Miami, bang Florida (Hoa Kỳ), Tổng Bí thư, Chủ tịch nước Tô Lâm và Tổng thống Hoa Kỳ Donald Trump đã ký Tuyên bố chung về việc kết thúc đàm phán Hiệp định Thương mại đối ứng, công bằng và cân bằng giữa Việt Nam và Hoa Kỳ (ART). Hai bên sẽ tiếp tục các bước cần thiết để tiến tới ký Hiệp định.</p>
+              </div>
+            </div>
+          </div>
+          <div class="flex border-b border-gray-300">
+            <div class="border-t border-gray-300 flex py-6">
+              <img
+                class="aspect-230/158 h-39.5 object-cover pr-6"
+                src="https://placehold.co/600x400"
+              />
+              <div class="flex-col">
+                <a class="uppercase text-red-700 block text-[12px]  font-bold">Thời sự </a>
+                <a class="block text-[26px] font-bold font-['Times_New_Roman']">Việt Nam và Hoa Kỳ ký Tuyên bố chung về kết thúc đàm phán Hiệp định Thương mại đối ứng</a>
+                <p class="text-[16px]">Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus eos nihil quis eveniet molestiae aspernatur facilis, harum doloribus similique quos veniam quia sed mollitia labore corrupti odit in eius rerum.</p>
+              </div>
+            </div>
+          </div>
+          <div class="bg-white h-130 w-196 mt-10"></div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
